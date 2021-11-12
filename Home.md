@@ -5,6 +5,6 @@ Details about custom keyboard shortcuts and other desktop environment customizat
 * KDE Plasma
 * GNOME
 * Cinnamon
-* Xfce
+* [Xfce](https://github.com/GoldenDrakeStudios/golden-drake-linux/wiki/Xfce)
 
 For more general information, please refer to the project's [README](https://github.com/GoldenDrakeStudios/golden-drake-linux#readme) file.
