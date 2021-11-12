@@ -1,5 +1,3 @@
-# Xfce
-
 [Xfce](https://www.xfce.org/) is a fast, stable, lightweight, and versatile desktop environment that is highly recommended, especially for older/lower-end computers, but also for getting every ounce of performance out of the latest and greatest machines.
 
 GDL's Xfce environment is customized as follows:
