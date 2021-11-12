@@ -1,5 +1,7 @@
 [Xfce](https://www.xfce.org/) is a fast, stable, lightweight, and versatile desktop environment that is highly recommended, especially for older/lower-end computers, but also for getting every ounce of performance out of the latest and greatest machines.
 
+## Customizations
+
 GDL's Xfce environment is customized as follows:
 
 - Thanks to [`xfce-superkey-git`](https://aur.archlinux.org/packages/xfce-superkey-git/), the Super key (a.k.a., Windows key) opens the Whisker Menu without any undesirable side effects. In addition, several keyboard shortcuts have been set up to use the Super key, including:
@@ -22,7 +24,17 @@ GDL's Xfce environment is customized as follows:
 - Visually, the environment is set up with a nice dark theme, a tasteful touch of red and gold here and there, and subtle window compositing effects, all of which can, like all settings and customizations, be changed to suit your personal taste and preferences.
 - If a game exhibits screen-tearing or other issues that might be caused by the window compositor, disable/enable compositing via this keyboard shortcut (chosen to match KDE Plasma and to avoid anything likely to be typed by accident): Alt+Shift+F12.
 
+## Software
+
+In addition to all the default GDL software and (most of) `xfce4-goodies`, the following packages are installed:
+
+- [Atril](https://github.com/mate-desktop/atril) for viewing PDFs, comic books, and various other documents.
+- [Audacious](https://audacious-media-player.org/) for listening to music and [Celluloid](https://celluloid-player.github.io/) ([mpv](https://mpv.io/)) for watching videos. [PulseAudio](https://www.freedesktop.org/wiki/Software/PulseAudio/) and [PipeWire](https://pipewire.org/) are installed along with all the [GStreamer](https://gstreamer.freedesktop.org/) multimedia plugins plus a soundfont for [MIDI](https://wiki.archlinux.org/title/MIDI) files.
+- [Gcolor2](http://gcolor2.sourceforge.net/) for selecting on-screen colors.
+
+## Limitations
+
 Please note that GDL's Xfce environment currently has the following minor limitations:
 
-* Although there is a GUI for adjusting the time zone of the desktop clock, there isn't a GUI for changing the actual system time zone. If you ever need to change it, open a terminal and use this command: `timedatectl set-timezone [Region/City]` (use tab-completion to see available options).
-* There is no GUI for creating additional user accounts. For advice on how to add a new user via the terminal, please refer to [this Arch Wiki page](https://wiki.archlinux.org/title/Users_and_groups#Example_adding_a_user).
+- Although there is a GUI for adjusting the time zone of the desktop clock, there isn't a GUI for changing the actual system time zone. If you ever need to change it, open a terminal and use this command: `timedatectl set-timezone [Region/City]` (use tab-completion to see available options).
+- There is no GUI for creating additional user accounts. For advice on how to add a new user via the terminal, please refer to [this Arch Wiki page](https://wiki.archlinux.org/title/Users_and_groups#Example_adding_a_user).
