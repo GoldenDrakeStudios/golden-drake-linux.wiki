@@ -3,7 +3,7 @@ Welcome to the Golden Drake Linux wiki!
 Details about custom keyboard shortcuts and other desktop environment customizations can be found here:
 
 - [KDE Plasma](https://github.com/GoldenDrakeStudios/golden-drake-linux/wiki/KDE-Plasma)
-- GNOME
+- [GNOME](https://github.com/GoldenDrakeStudios/golden-drake-linux/wiki/GNOME)
 - Cinnamon
 - [Xfce](https://github.com/GoldenDrakeStudios/golden-drake-linux/wiki/Xfce)
 
