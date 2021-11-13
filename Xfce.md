@@ -32,9 +32,9 @@ In addition to all the default GDL software and (most of) `xfce4-goodies`, the f
 - [Audacious](https://audacious-media-player.org/) for listening to music and [Celluloid](https://celluloid-player.github.io/) ([mpv](https://mpv.io/)) for watching videos. [PulseAudio](https://www.freedesktop.org/wiki/Software/PulseAudio/) and [PipeWire](https://pipewire.org/) are installed along with all the [GStreamer](https://gstreamer.freedesktop.org/) multimedia plugins plus a soundfont for [MIDI](https://wiki.archlinux.org/title/MIDI) files.
 - [Gcolor2](http://gcolor2.sourceforge.net/) for selecting on-screen colors.
 
-## Limitations
+## Notes
 
-Please note that GDL's Xfce environment currently has the following minor limitations:
+GDL's Xfce environment currently has the following minor limitations:
 
 - Although there is a GUI for adjusting the time zone of the desktop clock, there isn't a GUI for changing the actual system time zone. If you ever need to change it, open a terminal and use this command: `timedatectl set-timezone [Region/City]` (use tab-completion to see available options).
 - There is no GUI for creating additional user accounts. For advice on how to add a new user via the terminal, please refer to [this Arch Wiki page](https://wiki.archlinux.org/title/Users_and_groups#Example_adding_a_user).
