@@ -2,7 +2,7 @@
 
 ## Customizations
 
-- Red-and-black theme ([Matcha Dark Aliz](https://github.com/vinceliuice/Matcha-gtk-theme)) paired with golden icons ([Surfn Numix](https://github.com/erikdubois/Surfn)).
+- Red-and-black theme ([Matcha Dark Aliz](https://github.com/vinceliuice/Matcha-gtk-theme)) paired with golden icons ([Surfn Numix](https://github.com/erikdubois/Surfn)) and a golden cursor ([Breeze Amber](https://kver.wordpress.com/2015/01/09/curses-i-mean-cursors/)).
 - Thanks to [`xfce-superkey-git`](https://aur.archlinux.org/packages/xfce-superkey-git/), the Super key (a.k.a., Windows key) opens the Whisker Menu without any undesirable side effects. In addition, several keyboard shortcuts have been set up to use the Super key, including:
   - Super+Up: Maximize window.
   - Super+Down: Minimize window.
@@ -30,8 +30,10 @@ In addition to all the [default GDL software](https://github.com/GoldenDrakeStud
 - [Atril](https://github.com/mate-desktop/atril) for viewing PDFs, comic books, and various other documents.
 - [Audacious](https://audacious-media-player.org/) for listening to music and [Celluloid](https://celluloid-player.github.io/) ([mpv](https://mpv.io/)) for watching videos. [PulseAudio](https://www.freedesktop.org/wiki/Software/PulseAudio/) and [PipeWire](https://pipewire.org/) are installed along with all the [GStreamer](https://gstreamer.freedesktop.org/) multimedia plugins plus a soundfont for [MIDI](https://wiki.archlinux.org/title/MIDI) files.
 - [Gcolor2](http://gcolor2.sourceforge.net/) for selecting on-screen colors.
+- [GNOME Software](https://gitlab.gnome.org/GNOME/gnome-software) for discovering new (non-AUR) apps to install. NOTE: Installing/uninstalling apps works just fine, but the "Updates" feature doesn't work in Xfce. To update your system, type `yay` in a terminal.
 
 ## Notes
 
+- GNOME Software works well for installing/uninstalling apps, but the "Updates" feature doesn't work in Cinnamon. To update your system, type `yay` in a terminal.
 - Although there is a GUI for adjusting the time zone of the desktop clock, there isn't a GUI for changing the actual system time zone. If you ever need to change it, open a terminal and use this command: `timedatectl set-timezone [Region/City]` (use tab-completion to see available options).
 - There is no GUI for creating additional user accounts. For advice on how to add a new user via the terminal, please refer to [this Arch Wiki page](https://wiki.archlinux.org/title/Users_and_groups#Example_adding_a_user).
