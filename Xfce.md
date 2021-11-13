@@ -26,7 +26,7 @@ GDL's Xfce environment is customized as follows:
 
 ## Software
 
-In addition to all the default GDL software and (most of) `xfce4-goodies`, the following packages are installed:
+In addition to all the [default GDL software](https://github.com/GoldenDrakeStudios/golden-drake-linux#software) and (most of) [`xfce4-goodies`](https://archlinux.org/groups/x86_64/xfce4-goodies/), the following packages are installed:
 
 - [Atril](https://github.com/mate-desktop/atril) for viewing PDFs, comic books, and various other documents.
 - [Audacious](https://audacious-media-player.org/) for listening to music and [Celluloid](https://celluloid-player.github.io/) ([mpv](https://mpv.io/)) for watching videos. [PulseAudio](https://www.freedesktop.org/wiki/Software/PulseAudio/) and [PipeWire](https://pipewire.org/) are installed along with all the [GStreamer](https://gstreamer.freedesktop.org/) multimedia plugins plus a soundfont for [MIDI](https://wiki.archlinux.org/title/MIDI) files.
