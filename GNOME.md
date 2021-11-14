@@ -1,15 +1,15 @@
-[GNOME](https://www.gnome.org/) is an extraordinarily modern, clean, and elegant desktop environment (DE). It doesn't offer as many customization options as other DEs, but the unique experience it provides is very sleek, well-designed, and quite convenient once you get used to it, which doesn't take long. It's easy to see why it's become the flagship DE for certain major distros, such as Ubuntu and Fedora.
+[GNOME](https://www.gnome.org/) is an extraordinarily modern, clean, and elegant desktop environment (DE). It doesn't offer as many customization options as other DEs, but the unique experience it provides is sleek, well-designed, and efficient.
 
 ## Customizations
 
-- Red-and-black theme ([Matcha Dark Aliz](https://github.com/vinceliuice/Matcha-gtk-theme)) paired with golden icons ([Surfn Numix](https://github.com/erikdubois/Surfn)).
+- Red-and-black theme ([Matcha Dark Aliz](https://github.com/vinceliuice/Matcha-gtk-theme)) paired with golden icons ([Surfn Numix](https://github.com/erikdubois/Surfn)) and a golden cursor ([Breeze Amber](https://kver.wordpress.com/2015/01/09/curses-i-mean-cursors/)).
 - Keyboard shortcuts:
   - Super+D: Show desktop.
   - Super+W: Launch default **w**eb browser.
   - Super+T: Launch default **t**erminal.
   - Shift+Super+T: Launch a fun alternative **t**erminal ([`cool-retro-term`](https://github.com/Swordfish90/cool-retro-term)).
   - Super+C: Launch **c**alculator (`gnome-calculator`).
-  - Shift+Super+C: Launch GNOME **c**haracter map for convenient access to emojis and other special characters (`gnome-characters`).
+  - Shift+Super+C: Launch GNOME **c**haracter map to access emojis and other special characters (`gnome-characters`).
   - Super+E: Launch text **e**ditor (`gedit`).
   - Super+F: Launch **f**ile manager (`nautilus`).
   - Super+S: Launch **s**ettings manager.
@@ -21,10 +21,11 @@
 
 In addition to the [default GDL software](https://github.com/GoldenDrakeStudios/golden-drake-linux#software) and the [`gnome-extra`](https://archlinux.org/groups/x86_64/gnome-extra/) group, the following packages are installed:
 
-- [Variety](https://peterlevi.com/variety/), to provide wallpaper slideshow functionality.
+- [Variety](https://peterlevi.com/variety/) for wallpaper slideshow functionality.
 - [Gcolor3](https://www.hjdskes.nl/projects/gcolor3/) for selecting on-screen colors.
 - [Audacious](https://audacious-media-player.org/) for listening to music and [Celluloid](https://celluloid-player.github.io/) ([mpv](https://mpv.io/)) for watching videos. [PulseAudio](https://www.freedesktop.org/wiki/Software/PulseAudio/) and [PipeWire](https://pipewire.org/) are installed along with all the [GStreamer](https://gstreamer.freedesktop.org/) multimedia plugins plus a soundfont for [MIDI](https://wiki.archlinux.org/title/MIDI) files.
+- The [Transmission](https://transmissionbt.com/) BitTorrent client (GTK+ version).
 
 ## Notes
 
-- N/A
+- Some settings aren't available in GNOME's primary settings menu, but can be accessed through GNOME Tweaks or GNOME Extensions.
