@@ -19,12 +19,13 @@
 
 ## Software
 
-In addition to the [default GDL software](https://github.com/GoldenDrakeStudios/golden-drake-linux#software) and the basic [gnome](https://archlinux.org/groups/x86_64/gnome/) group, the following packages are installed:
+In addition to the [default GDL software](https://github.com/GoldenDrakeStudios/golden-drake-linux#software), the following packages are installed:
 
-- The [`gnome-extra`](https://archlinux.org/groups/x86_64/gnome-extra/) group, including:
+- The [`gnome`](https://archlinux.org/groups/x86_64/gnome/) group, including:
   - [GNOME Software](https://gitlab.gnome.org/GNOME/gnome-software) for managing updates and discovering new (non-AUR) apps to install
-  - [Evolution](https://wiki.gnome.org/Apps/Evolution) for integrated mail/calendar/contacts functionality
   - [Cheese](https://wiki.gnome.org/Apps/Cheese) for taking webcam pictures/video with various filters
+- The [`gnome-extra`](https://archlinux.org/groups/x86_64/gnome-extra/) group, including:
+  - [Evolution](https://wiki.gnome.org/Apps/Evolution) for integrated mail/calendar/contacts functionality
   - Several casual GNOME games, including:
     - [Mines](https://wiki.gnome.org/Apps/Mines)
     - [Nibbles](https://wiki.gnome.org/Apps/Nibbles)
@@ -33,7 +34,7 @@ In addition to the [default GDL software](https://github.com/GoldenDrakeStudios/
     - [Quadrapassel](https://wiki.gnome.org/Apps/Quadrapassel) (Tetris clone)
 - [Variety](https://peterlevi.com/variety/) for wallpaper slideshow functionality.
 - [Gcolor3](https://www.hjdskes.nl/projects/gcolor3/) for selecting on-screen colors.
-- [Drawing](https://maoschanz.github.io/drawing/) for simple graphical tasks (and [MacPaint](https://en.wikipedia.org/wiki/MacPaint) nostalgia)
+- [Drawing](https://maoschanz.github.io/drawing/) for simple graphical tasks (and [MacPaint](https://en.wikipedia.org/wiki/MacPaint) nostalgia).
 - [Audacious](https://audacious-media-player.org/) for music and [GNOME Videos](https://wiki.gnome.org/Apps/Videos) (a.k.a., Totem) for videos. [PulseAudio](https://www.freedesktop.org/wiki/Software/PulseAudio/) and [PipeWire](https://pipewire.org/) are installed along with all the [GStreamer](https://gstreamer.freedesktop.org/) multimedia plugins plus a soundfont for [MIDI](https://wiki.archlinux.org/title/MIDI) files.
 - The [Transmission](https://transmissionbt.com/) BitTorrent client (GTK+ version).
 
