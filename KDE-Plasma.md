@@ -31,6 +31,7 @@
 In addition to the [default GDL software](https://github.com/GoldenDrakeStudios/golden-drake-linux#software) and a few basic KDE apps, the following packages are installed:
 
 - [KolourPaint](https://apps.kde.org/kolourpaint/) for simple graphical tasks (and [MacPaint](https://en.wikipedia.org/wiki/MacPaint) nostalgia)
+- [Kamoso](https://apps.kde.org/kamoso/) for taking webcam pictures/video with various filters
 - The [kde-games](https://archlinux.org/groups/x86_64/kde-games/) group, including:
   - [KBlocks](https://apps.kde.org/kblocks/) (Tetris clone)
   - [KsirK](https://games.kde.org/games/ksirk/) (Risk clone)
