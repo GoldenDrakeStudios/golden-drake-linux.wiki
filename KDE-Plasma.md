@@ -1,15 +1,16 @@
-[KDE Plasma](https://kde.org/plasma-desktop/) is an extremely feature-rich desktop environment. It's more familiar and customizable than GNOME, more versatile than Cinnamon, more modern than Xfce, and (naturally) integrates well with various KDE tools such as [KDE Connect](https://kdeconnect.kde.org/), which can seamlessly connect your computer and smartphone.
+[KDE Plasma](https://kde.org/plasma-desktop/) is an extremely popular and feature-rich desktop environment. It's more familiar, customizable, and light on resources than GNOME, more versatile than Cinnamon, more modern than Xfce, and (naturally) integrates well with various fantastic KDE apps such as [Kdenlive](https://apps.kde.org/kdenlive/), an advanced video editor, and [KDE Connect](https://kdeconnect.kde.org/), which seamlessly connects your computer and smartphone. Highly recommended for most users!
 
 ## Customizations
 
 - Red-and-black theme ([Matchama Dark Aliz](https://gitlab.com/cscs/matchama-kde)) paired with neon icons ([BeautyLine](https://store.kde.org/p/1425426/)) and a golden cursor ([Breeze Amber](https://kver.wordpress.com/2015/01/09/curses-i-mean-cursors/)).
-- Keyboard shortcuts (note that the "Super" or "Windows" key is called "Meta" in KDE settings):
+- Keyboard shortcuts (note that the "Super" key is called "Meta" in KDE settings):
   - **Super+Up**: Maximize window.
   - **Super+Down**: Minimize window.
   - **Super+Right/Left**: Tile window to the right/left (**Super** can also be used with **numpad keys** for tiling to the corners and top/bottom of the screen).
-  - **Ctrl+Alt+Shift+Down/Up**: Decrease/increase opacity of active window (window opacity can also be decreased/increased by scrolling the **mouse wheel** on the window's title bar).
+  - **Ctrl+Alt+Shift+Down/Up**: Decrease/increase window opacity (alternatively, scroll the **mouse wheel** on the window's title bar).
   - **Ctrl+Alt+Up/Down/Left/Right** or **Super+Ctrl+Up/Down/Left/Right**: Move one workspace (virtual desktop) up/down/left/right.
-  - **Ctrl+Alt+Shift+Up/Down/Left/Right** or **Super+Ctrl+Shift+Up/Down/Left/Right**: Move active window one workspace (virtual desktop) up/down/left/right.
+  - **Ctrl+Alt+Shift+Up/Down/Left/Right** or **Super+Ctrl+Shift+Up/Down/Left/Right**: Move window one workspace (virtual desktop) up/down/left/right.
+  - **Super+B**: Hide/show window **b**orders.
   - **Super+D**: Show desktop.
   - **Super+W**: Launch default **w**eb browser.
   - **Super+C**: Launch **c**alculator (`kcalc`).
@@ -28,16 +29,17 @@
 
 ## Software
 
-In addition to the [default GDL software](https://github.com/GoldenDrakeStudios/golden-drake-linux#software) and a few basic KDE apps, the following packages are installed:
+In addition to the [default GDL software](https://github.com/GoldenDrakeStudios/golden-drake-linux#software) and some standard KDE apps ([Dolphin](https://apps.kde.org/dolphin/), [Kate](https://apps.kde.org/kate/), [Okular](https://apps.kde.org/okular/), etc.), the following packages are installed:
 
-- The [kde-games](https://archlinux.org/groups/x86_64/kde-games/) group, including:
+- A few [KDE games](https://apps.kde.org/categories/games/):
   - [KBlocks](https://apps.kde.org/kblocks/) (Tetris clone)
-  - [KsirK](https://games.kde.org/games/ksirk/) (Risk clone)
   - [KBreakout](https://games.kde.org/games/kbreakout/)
+  - [KMines](https://apps.kde.org/kmines/)
+  - [Kolf](https://apps.kde.org/kolf/)
   - [KReversi](https://games.kde.org/kreversi/)
+  - [KsirK](https://games.kde.org/games/ksirk/) (Risk clone)
   - [KSudoku](https://games.kde.org/games/ksudoku/)
 - [Audacious](https://audacious-media-player.org/) for music and [VLC](https://www.videolan.org/vlc/) for videos. [PulseAudio](https://www.freedesktop.org/wiki/Software/PulseAudio/) and [PipeWire](https://pipewire.org/) are installed along with a soundfont for [MIDI](https://wiki.archlinux.org/title/MIDI) files.
-- [KolourPaint](https://apps.kde.org/kolourpaint/) for simple graphical tasks (and [MacPaint](https://en.wikipedia.org/wiki/MacPaint) nostalgia).
 - [Kamoso](https://apps.kde.org/kamoso/) for taking webcam pictures/video with various filters.
 - The [Transmission](https://transmissionbt.com/) BitTorrent client (Qt version).
 
