@@ -39,9 +39,9 @@ In addition to the [default GDL software](https://github.com/GoldenDrakeStudios/
   - [KReversi](https://games.kde.org/kreversi/)
   - [KsirK](https://games.kde.org/games/ksirk/) (Risk clone)
   - [KSudoku](https://games.kde.org/games/ksudoku/)
-- [Audacious](https://audacious-media-player.org/) for music and [VLC](https://www.videolan.org/vlc/) for videos. [PulseAudio](https://www.freedesktop.org/wiki/Software/PulseAudio/) and [PipeWire](https://pipewire.org/) are installed along with a soundfont for [MIDI](https://wiki.archlinux.org/title/MIDI) files.
 - [Kamoso](https://apps.kde.org/kamoso/) for taking webcam pictures/video with various filters.
 - The [Transmission](https://transmissionbt.com/) BitTorrent client (Qt version).
+- [Discover](https://apps.kde.org/discover/) for managing updates and searching for new (non-AUR) apps to install.
 
 ## Notes
 
