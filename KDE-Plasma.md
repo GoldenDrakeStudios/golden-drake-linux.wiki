@@ -31,7 +31,7 @@
 
 In addition to the [default GDL software](https://github.com/GoldenDrakeStudios/golden-drake-linux#software) and some standard KDE apps ([Dolphin](https://apps.kde.org/dolphin/), [Kate](https://apps.kde.org/kate/), [Okular](https://apps.kde.org/okular/), etc.), the following packages are installed:
 
-- A few [KDE games](https://apps.kde.org/categories/games/):
+- A few casual [KDE games](https://apps.kde.org/categories/games/):
   - [KBlocks](https://apps.kde.org/kblocks/) (Tetris clone)
   - [KBreakout](https://games.kde.org/games/kbreakout/)
   - [KMines](https://apps.kde.org/kmines/)
