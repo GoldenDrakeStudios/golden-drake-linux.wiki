@@ -1,4 +1,6 @@
-[Cinnamon](https://cinnamon-spices.linuxmint.com/) is an excellent desktop environment that strikes a nice balance: it's more customizable (and lighter) than GNOME and more feature-rich (and modern) than Xfce, but won't "overwhelm" you with options the way KDE Plasma might. For users accustomed to Windows environments, this is a great choice.
+[Cinnamon](https://cinnamon-spices.linuxmint.com/) is an excellent desktop environment that strikes a nice balance: it's lighter and more customizable than GNOME and more modern and feature-rich than Xfce, yet it won't overwhelm you with options the way KDE Plasma might. If you just want a convenient, traditional environment and don't need lots of bells and whistles, this could be the perfect fit!
+
+[![Screenshot of Golden Drake Linux with a customized Cinnamon desktop environment](https://media.githubusercontent.com/media/GoldenDrakeStudios/golden-drake-linux/master/screenshots/gdl-cinnamon-small.jpg)](https://media.githubusercontent.com/media/GoldenDrakeStudios/golden-drake-linux/master/screenshots/gdl-cinnamon.jpg)
 
 ## Customizations
 
@@ -13,8 +15,8 @@
   - **Super+Down**: Un-maximize window.
   - **Super+H**: Minimize (**h**ide) window.
   - **Super+Right/Left**: Tile window to the right/left.
-  - **Shift+MonitorBrightnessDown/Up**: Decrease/increase opacity of active window (opacity can also be adjusted by scrolling the **mouse wheel** on the window's title bar).
-  - **Super+D**: Show desktop.
+  - **Shift+MonitorBrightnessDown/Up**: Decrease/increase window opacity (alternatively, scroll the **mouse wheel** on the window's title bar).
+  - **Super+D**: Show **d**esktop.
   - **Super+W**: Launch default **w**eb browser.
   - **Super+T**: Launch default **t**erminal.
   - **Shift+Super+T**: Launch a fun alternative **t**erminal ([`cool-retro-term`](https://github.com/Swordfish90/cool-retro-term)).
@@ -42,8 +44,6 @@ In addition to all the [default GDL software](https://github.com/GoldenDrakeStud
   - [Sudoku](https://wiki.gnome.org/Apps/Sudoku)
   - [Iagno](https://wiki.gnome.org/action/show/Apps/Reversi) (Reversi/Othello)
   - [Quadrapassel](https://wiki.gnome.org/Apps/Quadrapassel) (Tetris clone)
-- [Audacious](https://audacious-media-player.org/) for music and [Celluloid](https://celluloid-player.github.io/) ([mpv](https://mpv.io/)) for videos. [PulseAudio](https://www.freedesktop.org/wiki/Software/PulseAudio/) and [PipeWire](https://pipewire.org/) are installed along with all the [GStreamer](https://gstreamer.freedesktop.org/) multimedia plugins plus a soundfont for [MIDI](https://wiki.archlinux.org/title/MIDI) files.
-- The [Transmission](https://transmissionbt.com/) BitTorrent client (GTK+ version).
 - [GNOME Software](https://gitlab.gnome.org/GNOME/gnome-software) for discovering new (non-AUR) apps to install.
 
 ## Notes
