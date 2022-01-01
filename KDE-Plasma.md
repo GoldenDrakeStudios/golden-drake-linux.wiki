@@ -1,4 +1,6 @@
-[KDE Plasma](https://kde.org/plasma-desktop/) is an extremely popular and feature-rich desktop environment. It's more familiar, customizable, and light on resources than GNOME, more versatile than Cinnamon, more modern than Xfce, and (naturally) integrates well with various fantastic KDE apps such as [Kdenlive](https://apps.kde.org/kdenlive/), an advanced video editor, and [KDE Connect](https://kdeconnect.kde.org/), which seamlessly connects your computer and smartphone. Highly recommended for most users!
+[KDE Plasma](https://kde.org/plasma-desktop/) is an extremely popular and feature-rich desktop environment. It's more familiar, customizable, and light on resources than GNOME, more versatile than Cinnamon, and more modern than Xfce. Highly recommended for most users!
+
+[![Screenshot of Golden Drake Linux with a customized KDE Plasma desktop environment](https://media.githubusercontent.com/media/GoldenDrakeStudios/golden-drake-linux/master/screenshots/gdl-kde-plasma-small.jpg)](https://media.githubusercontent.com/media/GoldenDrakeStudios/golden-drake-linux/master/screenshots/gdl-kde-plasma.jpg)
 
 ## Customizations
 
@@ -29,9 +31,15 @@
 
 ## Software
 
-In addition to the [default GDL software](https://github.com/GoldenDrakeStudios/golden-drake-linux#software) and some standard KDE apps ([Dolphin](https://apps.kde.org/dolphin/), [Kate](https://apps.kde.org/kate/), [Okular](https://apps.kde.org/okular/), etc.), the following packages are installed:
+In addition to the [default GDL software](https://github.com/GoldenDrakeStudios/golden-drake-linux#software), the following packages are installed:
 
-- A few casual [KDE games](https://apps.kde.org/categories/games/):
+- Several standard KDE apps, including:
+  - [KDE Connect](https://kdeconnect.kde.org/) for seamlessly connecting your PC and smartphone.
+  - [Okular](https://apps.kde.org/okular/) for viewing PDFs, comic books, and various other documents.
+  - [Gwenview](https://apps.kde.org/gwenview/) for viewing images.
+  - [Kamoso](https://apps.kde.org/kamoso/) for taking webcam pictures/video with various filters.
+  - [Discover](https://apps.kde.org/discover/) for managing updates and searching for new (non-AUR) apps to install.
+- A handful of casual [KDE games](https://apps.kde.org/categories/games/):
   - [KBlocks](https://apps.kde.org/kblocks/) (Tetris clone)
   - [KBreakout](https://games.kde.org/games/kbreakout/)
   - [KMines](https://apps.kde.org/kmines/)
@@ -39,9 +47,6 @@ In addition to the [default GDL software](https://github.com/GoldenDrakeStudios/
   - [KReversi](https://games.kde.org/kreversi/)
   - [KsirK](https://games.kde.org/games/ksirk/) (Risk clone)
   - [KSudoku](https://games.kde.org/games/ksudoku/)
-- [Kamoso](https://apps.kde.org/kamoso/) for taking webcam pictures/video with various filters.
-- The [Transmission](https://transmissionbt.com/) BitTorrent client (Qt version).
-- [Discover](https://apps.kde.org/discover/) for managing updates and searching for new (non-AUR) apps to install.
 
 ## Notes
 
