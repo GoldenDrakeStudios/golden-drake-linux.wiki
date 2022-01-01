@@ -1,4 +1,6 @@
-[Xfce](https://www.xfce.org/) is a fast, stable, lightweight, and versatile desktop environment that is highly recommended, especially for older/lower-end computers, but also for getting every ounce of performance out of the latest and greatest machines.
+[Xfce](https://www.xfce.org/) is an especially fast, stable, and lightweight desktop environment which, though old-fashioned in some ways, is also highly customizable and offers most (though not quite all) of the features a modern user typically expects. As such, it's particularly well-suited for experienced Linux users hoping to breathe new life into a lower-end PC or get every ounce of performance out of a higher-end machine!
+
+[![Screenshot of Golden Drake Linux with a customized Xfce desktop environment](https://media.githubusercontent.com/media/GoldenDrakeStudios/golden-drake-linux/master/screenshots/gdl-xfce-small.jpg)](https://media.githubusercontent.com/media/GoldenDrakeStudios/golden-drake-linux/master/screenshots/gdl-xfce.jpg)
 
 ## Customizations
 
@@ -25,8 +27,9 @@
 
 ## Software
 
-In addition to all the [default GDL software](https://github.com/GoldenDrakeStudios/golden-drake-linux#software) and (most of) [`xfce4-goodies`](https://archlinux.org/groups/x86_64/xfce4-goodies/), the following packages are installed:
+In addition to all the [default GDL software](https://github.com/GoldenDrakeStudios/golden-drake-linux#software), the following packages are installed:
 
+- Most of the [`xfce4-goodies`](https://archlinux.org/groups/x86_64/xfce4-goodies/) group, including [Ristretto](https://docs.xfce.org/apps/ristretto/) for viewing images.
 - [Atril](https://github.com/mate-desktop/atril) for viewing PDFs, comic books, and various other documents.
 - [Cheese](https://wiki.gnome.org/Apps/Cheese) for taking webcam pictures/video with various filters.
 - A few casual GNOME games:
@@ -35,9 +38,7 @@ In addition to all the [default GDL software](https://github.com/GoldenDrakeStud
   - [Sudoku](https://wiki.gnome.org/Apps/Sudoku)
   - [Iagno](https://wiki.gnome.org/action/show/Apps/Reversi) (Reversi/Othello)
   - [Quadrapassel](https://wiki.gnome.org/Apps/Quadrapassel) (Tetris clone)
-- [Audacious](https://audacious-media-player.org/) for music and [Celluloid](https://celluloid-player.github.io/) ([mpv](https://mpv.io/)) for videos. [PulseAudio](https://www.freedesktop.org/wiki/Software/PulseAudio/) and [PipeWire](https://pipewire.org/) are installed along with all the [GStreamer](https://gstreamer.freedesktop.org/) multimedia plugins plus a soundfont for [MIDI](https://wiki.archlinux.org/title/MIDI) files.
 - [Gcolor2](http://gcolor2.sourceforge.net/) for selecting on-screen colors.
-- The [Transmission](https://transmissionbt.com/) BitTorrent client (GTK+ version).
 - [GNOME Software](https://gitlab.gnome.org/GNOME/gnome-software) for discovering new (non-AUR) apps to install.
 
 ## Notes
