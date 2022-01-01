@@ -11,7 +11,7 @@
   - **Ctrl+Alt+Up/Down/Left/Right** or **Super+Ctrl+Up/Down/Left/Right**: Move one workspace (virtual desktop) up/down/left/right.
   - **Ctrl+Alt+Shift+Up/Down/Left/Right** or **Super+Ctrl+Shift+Up/Down/Left/Right**: Move window one workspace (virtual desktop) up/down/left/right.
   - **Super+B**: Hide/show window **b**orders.
-  - **Super+D**: Show desktop.
+  - **Super+D**: Show **d**esktop.
   - **Super+W**: Launch default **w**eb browser.
   - **Super+C**: Launch **c**alculator (`kcalc`).
   - **Super+T**: Launch default **t**erminal (`konsole`).
