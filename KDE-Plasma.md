@@ -9,7 +9,7 @@
   - **Super+Up**: Maximize window.
   - **Super+Down**: Minimize window.
   - **Super+Right/Left**: Tile window to the right/left (**Super** can also be used with **numpad keys** for tiling to the corners and top/bottom of the screen).
-  - **Ctrl+Alt+Shift+Down/Up**: Decrease/increase window opacity (alternatively, scroll the **mouse wheel** on the window's title bar).
+  - **Shift+MonitorBrightnessDown/Up**: Decrease/increase window opacity (alternatively, scroll the **mouse wheel** on the window's title bar).
   - **Ctrl+Alt+Up/Down/Left/Right** or **Super+Ctrl+Up/Down/Left/Right**: Move one workspace (virtual desktop) up/down/left/right.
   - **Ctrl+Alt+Shift+Up/Down/Left/Right** or **Super+Ctrl+Shift+Up/Down/Left/Right**: Move window one workspace (virtual desktop) up/down/left/right.
   - **Super+B**: Hide/show window **b**orders.
