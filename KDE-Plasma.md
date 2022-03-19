@@ -1,6 +1,6 @@
 [KDE Plasma](https://kde.org/plasma-desktop/) is an extremely popular and feature-rich desktop environment. It's more familiar, customizable, and light on resources than GNOME, more versatile than Cinnamon, and more modern than Xfce. Highly recommended for most users!
 
-[![Screenshot of Golden Drake Linux with a customized KDE Plasma desktop environment](https://media.githubusercontent.com/media/GoldenDrakeStudios/golden-drake-linux/master/screenshots/gdl-kde-plasma-small.jpg)](https://media.githubusercontent.com/media/GoldenDrakeStudios/golden-drake-linux/master/screenshots/gdl-kde-plasma.jpg)
+[![Screenshot of Golden Drake Linux with a customized KDE Plasma desktop environment](https://media.githubusercontent.com/media/GoldenDrakeStudios/golden-drake-linux/master/images/screenshots/gdl-kde-plasma-small.jpg)](https://media.githubusercontent.com/media/GoldenDrakeStudios/golden-drake-linux/master/images/screenshots/gdl-kde-plasma.jpg)
 
 ## Customizations
 
