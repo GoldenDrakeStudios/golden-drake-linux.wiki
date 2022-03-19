@@ -1,6 +1,6 @@
 [Cinnamon](https://cinnamon-spices.linuxmint.com/) is an excellent desktop environment that strikes a nice balance: it's lighter and more customizable than GNOME and more modern and feature-rich than Xfce, yet it won't overwhelm you with options the way KDE Plasma might. If you just want a convenient, traditional environment and don't need lots of bells and whistles, this could be the perfect fit!
 
-[![Screenshot of Golden Drake Linux with a customized Cinnamon desktop environment](https://media.githubusercontent.com/media/GoldenDrakeStudios/golden-drake-linux/master/screenshots/gdl-cinnamon-small.jpg)](https://media.githubusercontent.com/media/GoldenDrakeStudios/golden-drake-linux/master/screenshots/gdl-cinnamon.jpg)
+[![Screenshot of Golden Drake Linux with a customized Cinnamon desktop environment](https://media.githubusercontent.com/media/GoldenDrakeStudios/golden-drake-linux/master/images/screenshots/gdl-cinnamon-small.jpg)](https://media.githubusercontent.com/media/GoldenDrakeStudios/golden-drake-linux/master/images/screenshots/gdl-cinnamon.jpg)
 
 ## Customizations
 
