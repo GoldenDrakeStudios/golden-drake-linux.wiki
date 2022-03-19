@@ -1,6 +1,6 @@
 [Xfce](https://www.xfce.org/) is an especially fast, stable, and lightweight desktop environment which, though old-fashioned in some ways, is also highly customizable and offers most (though not quite all) of the features a modern user typically expects. As such, it's particularly well-suited for experienced Linux users hoping to breathe new life into a lower-end PC or get every ounce of performance out of a higher-end machine!
 
-[![Screenshot of Golden Drake Linux with a customized Xfce desktop environment](https://media.githubusercontent.com/media/GoldenDrakeStudios/golden-drake-linux/master/screenshots/gdl-xfce-small.jpg)](https://media.githubusercontent.com/media/GoldenDrakeStudios/golden-drake-linux/master/screenshots/gdl-xfce.jpg)
+[![Screenshot of Golden Drake Linux with a customized Xfce desktop environment](https://media.githubusercontent.com/media/GoldenDrakeStudios/golden-drake-linux/master/images/screenshots/gdl-xfce-small.jpg)](https://media.githubusercontent.com/media/GoldenDrakeStudios/golden-drake-linux/master/images/screenshots/gdl-xfce.jpg)
 
 ## Customizations
 
