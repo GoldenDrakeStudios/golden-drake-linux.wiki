@@ -1,6 +1,6 @@
 [GNOME](https://www.gnome.org/) is an extraordinarily modern, clean, and elegant desktop environment (DE). It's a bit resource-heavy and not as customizable as other DEs, but the unique experience it provides is sleek, cohesive, and efficient and [extensions](https://extensions.gnome.org/) can be installed for increased options and functionalities. If you have a powerful PC and love smooth yet minimalist design, this might be the perfect DE for you!
 
-[![Screenshot of Golden Drake Linux with a customized GNOME desktop environment](https://media.githubusercontent.com/media/GoldenDrakeStudios/golden-drake-linux/master/screenshots/gdl-gnome-small.jpg)](https://media.githubusercontent.com/media/GoldenDrakeStudios/golden-drake-linux/master/screenshots/gdl-gnome.jpg)
+[![Screenshot of Golden Drake Linux with a customized GNOME desktop environment](https://media.githubusercontent.com/media/GoldenDrakeStudios/golden-drake-linux/master/images/screenshots/gdl-gnome-small.jpg)](https://media.githubusercontent.com/media/GoldenDrakeStudios/golden-drake-linux/master/images/screenshots/gdl-gnome.jpg)
 
 ## Customizations
 
