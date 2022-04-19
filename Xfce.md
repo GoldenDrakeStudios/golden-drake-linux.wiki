@@ -5,24 +5,24 @@
 ## Customizations
 
 - Red-and-black theme ([Matcha Dark Aliz](https://github.com/vinceliuice/Matcha-gtk-theme)) paired with golden icons ([Surfn Numix](https://github.com/erikdubois/Surfn)) and a golden cursor ([Breeze Amber](https://kver.wordpress.com/2015/01/09/curses-i-mean-cursors/)).
-- Thanks to [`xfce-superkey-git`](https://aur.archlinux.org/packages/xfce-superkey-git/), the :kbd:`Super` key (a.k.a., :kbd:`Windows` key) opens the Whisker Menu without any undesirable side effects. In addition, several keyboard shortcuts have been set up to use the :kbd:`Super` key, including:
-  - :kbd:`Super`+:kbd:`Up`: Maximize window.
-  - :kbd:`Super`+:kbd:`Down`: Minimize window.
-  - :kbd:`Super`+:kbd:`Right`/:kbd:`Left`: Tile window to the right/left (:kbd:`Super` can also be used with numpad keys for tiling to the corners and top/bottom of the screen).
-  - :kbd:`Super`+:kbd:`D`: Show **d**esktop.
-  - :kbd:`Super`+:kbd:`W`: Launch default **w**eb browser.
-  - :kbd:`Super`+:kbd:`T`: Launch default **t**erminal.
-  - :kbd:`Shift`+:kbd:`Super`+:kbd:`T`: Launch a fun alternative **t**erminal ([`cool-retro-term`](https://github.com/Swordfish90/cool-retro-term)).
-  - :kbd:`Super`+:kbd:`C`: Launch **c**alculator (`galculator`).
-  - :kbd:`Shift`+:kbd:`Super`+:kbd:`C`: Launch GNOME **c**haracter map to access emojis and other special characters (`gnome-characters`).
-  - :kbd:`Super`+:kbd:`E`: Launch text **e**ditor (`mousepad`).
-  - :kbd:`Super`+:kbd:`F`: Launch **f**ile manager (`thunar`).
-  - :kbd:`Super`+:kbd:`S`: Launch **s**ettings manager (`xfce4-settings-manager`).
-  - :kbd:`Super`+:kbd:`K`: **K**ill selected window (`xkill`).
-  - :kbd:`Super`+:kbd:`L`: **L**ock screen (`xflock4`).
-- If a game exhibits screen-tearing or other issues that might be caused by the window compositor, disable/enable compositing via this keyboard shortcut (chosen to match KDE Plasma and avoid anything likely to be typed by accident): :kbd:`Alt`+:kbd:`Shift`+:kbd:`F12`.
-- With compositing enabled, the opacity of (some) windows can be decreased/increased by holding :kbd:`Alt` while scrolling the mouse wheel on the window's title bar.
-- The default terminal emulator has been set to [`terminator`](https://wiki.archlinux.org/title/Terminator) to take advantage of its ability to split the terminal vertically (:kbd:`Ctrl`+:kbd:`Shift`+:kbd:`E`) and horizontally (:kbd:`Ctrl`+:kbd:`Shift`+:kbd:`O`). The Xfce terminal is still available as a backup and, of course, you can easily install your own favorite terminal.
+- Thanks to [`xfce-superkey-git`](https://aur.archlinux.org/packages/xfce-superkey-git/), the <kbd>Super</kbd> key (a.k.a., <kbd>Windows</kbd> key) opens the Whisker Menu without any undesirable side effects. In addition, several keyboard shortcuts have been set up to use the <kbd>Super</kbd> key, including:
+  - <kbd>Super</kbd>+<kbd>↑</kbd>: Maximize window.
+  - <kbd>Super</kbd>+<kbd>↓</kbd>: Minimize window.
+  - <kbd>Super</kbd>+<kbd>←</kbd>/<kbd>→</kbd>: Tile window to the left/right (<kbd>Super</kbd> can also be used with numpad keys for tiling to the corners and top/bottom of the screen).
+  - <kbd>Super</kbd>+<kbd>D</kbd>: Show **d**esktop.
+  - <kbd>Super</kbd>+<kbd>W</kbd>: Launch default **w**eb browser.
+  - <kbd>Super</kbd>+<kbd>T</kbd>: Launch default **t**erminal.
+  - <kbd>Shift</kbd>+<kbd>Super</kbd>+<kbd>T</kbd>: Launch a fun alternative **t**erminal ([`cool-retro-term`](https://github.com/Swordfish90/cool-retro-term)).
+  - <kbd>Super</kbd>+<kbd>C</kbd>: Launch **c**alculator (`galculator`).
+  - <kbd>Shift</kbd>+<kbd>Super</kbd>+<kbd>C</kbd>: Launch GNOME **c**haracter map to access emojis and other special characters (`gnome-characters`).
+  - <kbd>Super</kbd>+<kbd>E</kbd>: Launch text **e**ditor (`mousepad`).
+  - <kbd>Super</kbd>+<kbd>F</kbd>: Launch **f**ile manager (`thunar`).
+  - <kbd>Super</kbd>+<kbd>S</kbd>: Launch **s**ettings manager (`xfce4-settings-manager`).
+  - <kbd>Super</kbd>+<kbd>K</kbd>: **K**ill selected window (`xkill`).
+  - <kbd>Super</kbd>+<kbd>L</kbd>: **L**ock screen (`xflock4`).
+- If a game exhibits screen-tearing or other issues that might be caused by the window compositor, disable/enable compositing via this keyboard shortcut (chosen to match KDE Plasma and avoid anything likely to be typed by accident): <kbd>Alt</kbd>+<kbd>Shift</kbd>+<kbd>F12</kbd>.
+- With compositing enabled, the opacity of (some) windows can be decreased/increased by holding <kbd>Alt</kbd> while scrolling the mouse wheel on the window's title bar.
+- The default terminal emulator has been set to [`terminator`](https://wiki.archlinux.org/title/Terminator) to take advantage of its ability to split the terminal vertically (<kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>E</kbd>) and horizontally (<kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>O</kbd>). The Xfce terminal is still available as a backup and, of course, you can easily install your own favorite terminal.
 - To avoid annoyance, the standard "alert bell/beep" is disabled and the behavior of highlighting text by holding the Shift key while using numpad keys is adjusted to suit most modern users' expectations. These settings occur at login courtesy of the [`.xprofile`](https://github.com/GoldenDrakeStudios/golden-drake-linux/blob/master/extra/xfce/.xprofile) file, which can be modified if desired. Settings for [IBus keyboard input](https://wiki.archlinux.org/title/IBus) are also added to `.xprofile` if any IBus software is selected during installation (e.g., for typing in Chinese, Japanese, or Korean).
 
 ## Software
