@@ -11,6 +11,7 @@
   - [World Clock Calendar](https://cinnamon-spices.linuxmint.com/applets/view/108) (to replace the more basic clock/calendar)
   - [Spices Update](https://cinnamon-spices.linuxmint.com/applets/view/309) (to assist in updating applets and other "spices")
 - Keyboard shortcuts:
+
 <kbd>Super</kbd>+<kbd>↑</kbd> | Maximize window.
 <kbd>Super</kbd>+<kbd>↓</kbd> | Un-maximize window.
 <kbd>Super</kbd>+<kbd>H</kbd> | Minimize (**h**ide) window.
@@ -27,6 +28,7 @@
 <kbd>Super</kbd>+<kbd>S</kbd> | Launch **s**ettings manager.
 <kbd>Super</kbd>+<kbd>K</kbd> | **K**ill selected window (`xkill`).
 <kbd>Super</kbd>+<kbd>L</kbd> | **L**ock screen.
+
 - The default terminal emulator has been set to [Terminator](https://wiki.archlinux.org/title/Terminator) to take advantage of its ability to split the terminal vertically, <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>E</kbd>, and horizontally, <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>O</kbd>.
 - Finally, the behavior of highlighting text by holding <kbd>Shift</kbd> while using numpad keys is adjusted to suit most modern users' expectations.
 
