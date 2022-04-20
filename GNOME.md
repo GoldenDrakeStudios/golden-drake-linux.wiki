@@ -6,17 +6,17 @@
 
 - Red-and-black theme ([Matcha Dark Aliz](https://github.com/vinceliuice/Matcha-gtk-theme)) paired with golden icons ([Surfn Numix](https://github.com/erikdubois/Surfn)) and a golden cursor ([Breeze Amber](https://kver.wordpress.com/2015/01/09/curses-i-mean-cursors/)).
 - Keyboard shortcuts:
-  - <kbd>Super</kbd>+<kbd>D</kbd>: Show **d**esktop.
-  - <kbd>Super</kbd>+<kbd>W</kbd>: Launch default **w**eb browser.
-  - <kbd>Super</kbd>+<kbd>T</kbd>: Launch default **t**erminal (`terminator`).
-  - <kbd>Shift</kbd>+<kbd>Super</kbd>+<kbd>T</kbd>: Launch a fun alternative **t**erminal ([`cool-retro-term`](https://github.com/Swordfish90/cool-retro-term)).
-  - <kbd>Super</kbd>+<kbd>C</kbd>: Launch **c**alculator (`gnome-calculator`).
-  - <kbd>Shift</kbd>+<kbd>Super</kbd>+<kbd>C</kbd>: Launch GNOME **c**haracter map to access emojis and other special characters (`gnome-characters`).
-  - <kbd>Super</kbd>+<kbd>E</kbd>: Launch text **e**ditor (`gedit`).
-  - <kbd>Super</kbd>+<kbd>F</kbd>: Launch **f**ile manager (`nautilus`).
-  - <kbd>Super</kbd>+<kbd>S</kbd>: Launch **s**ettings manager.
-  - <kbd>Super</kbd>+<kbd>L</kbd>: **L**ock screen.
-- The default terminal emulator is set to [Terminator](https://wiki.archlinux.org/title/Terminator) to take advantage of its ability to split the terminal vertically (<kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>E</kbd>) and horizontally (<kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>O</kbd>). The [GNOME Terminal](https://gitlab.gnome.org/GNOME/gnome-terminal) is still available as a backup and, of course, you can easily install your own favorite terminal.
+<kbd>Super</kbd>+<kbd>D</kbd> | Show **d**esktop.
+<kbd>Super</kbd>+<kbd>W</kbd> | Launch default **w**eb browser.
+<kbd>Super</kbd>+<kbd>T</kbd> | Launch default **t**erminal (`terminator`).
+<kbd>Shift</kbd>+<kbd>Super</kbd>+<kbd>T</kbd> | Launch a fun alternative **t**erminal ([`cool-retro-term`](https://github.com/Swordfish90/cool-retro-term)).
+<kbd>Super</kbd>+<kbd>C</kbd> | Launch **c**alculator (`gnome-calculator`).
+<kbd>Shift</kbd>+<kbd>Super</kbd>+<kbd>C</kbd> | Launch GNOME **c**haracter map to access emojis and other special characters (`gnome-characters`).
+<kbd>Super</kbd>+<kbd>E</kbd> | Launch text **e**ditor (`gedit`).
+<kbd>Super</kbd>+<kbd>F</kbd> | Launch **f**ile manager (`nautilus`).
+<kbd>Super</kbd>+<kbd>S</kbd> | Launch **s**ettings manager.
+<kbd>Super</kbd>+<kbd>L</kbd> | **L**ock screen.
+- The default terminal emulator is set to [Terminator](https://wiki.archlinux.org/title/Terminator) to take advantage of its ability to split the terminal vertically, <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>E</kbd>, and horizontally, <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>O</kbd>. The [GNOME Terminal](https://gitlab.gnome.org/GNOME/gnome-terminal) is still available as a backup and, of course, you can easily install your own favorite terminal.
 - Finally, the behavior of highlighting text by holding <kbd>Shift</kbd> while using numpad keys is adjusted to suit most modern users' expectations.
 
 ## Software
