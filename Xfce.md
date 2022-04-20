@@ -43,6 +43,6 @@ In addition to all the [default GDL software](https://github.com/GoldenDrakeStud
 
 ## Notes
 
-- [GNOME Software](https://gitlab.gnome.org/GNOME/gnome-software) works well for installing/uninstalling apps, but the "Updates" feature doesn't work in Xfce. To update your system, type `yay` in a terminal.
+- [GNOME Software](https://gitlab.gnome.org/GNOME/gnome-software) works well for installing/uninstalling apps, but the "Updates" feature may not work in Xfce. To update your system, type `yay` in a terminal.
 - Although there is a GUI for adjusting the time zone of the desktop clock, there isn't a GUI for changing the actual system time zone. If you ever need to change it, open a terminal and use this command: `timedatectl set-timezone [Region/City]` (use tab-completion to see available options).
 - There is no GUI for creating additional user accounts. For advice on how to add a new user via the terminal, please refer to [this ArchWiki article](https://wiki.archlinux.org/title/Users_and_groups#Example_adding_a_user).
