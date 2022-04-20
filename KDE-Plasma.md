@@ -7,6 +7,8 @@
 - Red-and-black theme ([Matchama Dark Aliz](https://gitlab.com/cscs/matchama-kde)) paired with neon icons ([BeautyLine](https://store.kde.org/p/1425426/)) and a golden cursor ([Breeze Amber](https://kver.wordpress.com/2015/01/09/curses-i-mean-cursors/)).
 - Keyboard shortcuts (note that <kbd>Super</kbd> is called <kbd>Meta</kbd> in KDE settings):
 
+Shortcut | Effect
+--- | ---
 <kbd>Super</kbd>+<kbd>↑</kbd> | Maximize window.
 <kbd>Super</kbd>+<kbd>↓</kbd> | Minimize window.
 <kbd>Super</kbd>+<kbd>←</kbd>/<kbd>→</kbd> | Tile window to the left/right (<kbd>Super</kbd> can also be used with numpad keys for tiling to the corners and top/bottom of the screen).
@@ -28,6 +30,8 @@
 
 - Two keyboard shortcuts have also been added to the terminal emulator [Konsole](https://konsole.kde.org/) to assist those accustomed to [Terminator](https://wiki.archlinux.org/title/Terminator):
 
+Shortcut | Effect
+--- | ---
 <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>E</kbd> | Split the terminal vertically.
 <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>O</kbd> | Split the terminal horizontally.
 

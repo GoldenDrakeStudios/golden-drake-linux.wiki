@@ -12,6 +12,8 @@
   - [Spices Update](https://cinnamon-spices.linuxmint.com/applets/view/309) (to assist in updating applets and other "spices")
 - Keyboard shortcuts:
 
+Shortcut | Effect
+--- | ---
 <kbd>Super</kbd>+<kbd>↑</kbd> | Maximize window.
 <kbd>Super</kbd>+<kbd>↓</kbd> | Un-maximize window.
 <kbd>Super</kbd>+<kbd>H</kbd> | Minimize (**h**ide) window.

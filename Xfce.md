@@ -7,6 +7,8 @@
 - Red-and-black theme ([Matcha Dark Aliz](https://github.com/vinceliuice/Matcha-gtk-theme)) paired with golden icons ([Surfn Numix](https://github.com/erikdubois/Surfn)) and a golden cursor ([Breeze Amber](https://kver.wordpress.com/2015/01/09/curses-i-mean-cursors/)).
 - Thanks to [`xfce-superkey-git`](https://aur.archlinux.org/packages/xfce-superkey-git/), the <kbd>Super</kbd> key (a.k.a., <kbd>Windows</kbd> key) opens the Whisker Menu without any undesirable side effects. In addition, several keyboard shortcuts have been set up to use the <kbd>Super</kbd> key, including:
 
+Shortcut | Effect
+--- | ---
 <kbd>Super</kbd>+<kbd>↑</kbd> | Maximize window.
 <kbd>Super</kbd>+<kbd>↓</kbd> | Minimize window.
 <kbd>Super</kbd>+<kbd>←</kbd>/<kbd>→</kbd> | Tile window to the left/right (<kbd>Super</kbd> can also be used with numpad keys for tiling to the corners and top/bottom of the screen).

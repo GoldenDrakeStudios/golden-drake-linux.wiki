@@ -7,6 +7,8 @@
 - Red-and-black theme ([Matcha Dark Aliz](https://github.com/vinceliuice/Matcha-gtk-theme)) paired with golden icons ([Surfn Numix](https://github.com/erikdubois/Surfn)) and a golden cursor ([Breeze Amber](https://kver.wordpress.com/2015/01/09/curses-i-mean-cursors/)).
 - Keyboard shortcuts:
 
+Shortcut | Effect
+--- | ---
 <kbd>Super</kbd>+<kbd>D</kbd> | Show **d**esktop.
 <kbd>Super</kbd>+<kbd>W</kbd> | Launch default **w**eb browser.
 <kbd>Super</kbd>+<kbd>T</kbd> | Launch default **t**erminal (`terminator`).
