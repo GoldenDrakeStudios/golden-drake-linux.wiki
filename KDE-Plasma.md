@@ -8,10 +8,10 @@
 - Keyboard shortcuts (note that <kbd>Super</kbd> is called <kbd>Meta</kbd> in KDE settings):
   - <kbd>Super</kbd>+<kbd>↑</kbd>: Maximize window.
   - <kbd>Super</kbd>+<kbd>↓</kbd>: Minimize window.
-  - <kbd>Super</kbd>+<kbd>↑</kbd>/<kbd>↓</kbd>/<kbd>←</kbd>/<kbd>→</kbd>: Tile window to the left/right (<kbd>Super</kbd> can also be used with numpad keys for tiling to the corners and top/bottom of the screen).
-  - <kbd>Shift</kbd>+<kbd>🔆⇧</kbd>/<kbd>🔅⇩</kbd>(monitor brightness up/down): Increase/decrease window opacity (alternatively, scroll the mouse wheel on the window's title bar).
-  - <kbd>Ctrl</kbd>+<kbd>Alt</kbd>+<kbd>↑</kbd>/<kbd>↓</kbd>/<kbd>←</kbd>/<kbd>→</kbd> or <kbd>Super</kbd>+<kbd>Ctrl+<kbd>↑</kbd>/<kbd>↓</kbd>/<kbd>←</kbd>/<kbd>→</kbd>: Move one workspace (virtual desktop) up/down/left/right.
-  - <kbd>Ctrl</kbd>+<kbd>Alt</kbd>+<kbd>Shift</kbd>+<kbd>↑</kbd>/<kbd>↓</kbd>/<kbd>←</kbd>/<kbd>→</kbd> or <kbd>Super</kbd>+<kbd>Ctrl+Shift+<kbd>↑</kbd>/<kbd>↓</kbd>/<kbd>←</kbd>/<kbd>→</kbd>: Move window one workspace (virtual desktop) up/down/left/right.
+  - <kbd>Super</kbd>+<kbd>←</kbd>/<kbd>→</kbd>: Tile window to the left/right (<kbd>Super</kbd> can also be used with numpad keys for tiling to the corners and top/bottom of the screen).
+  - <kbd>Shift</kbd>+<kbd>🔆⇧</kbd>/<kbd>🔅⇩</kbd>: Increase/decrease window opacity (alternatively, scroll the mouse wheel on the window's title bar).
+  - <kbd>Ctrl</kbd>+<kbd>Alt</kbd>+<kbd>↑</kbd>/<kbd>↓</kbd>/<kbd>←</kbd>/<kbd>→</kbd> or <kbd>Super</kbd>+<kbd>Ctrl</kbd>+<kbd>↑</kbd>/<kbd>↓</kbd>/<kbd>←</kbd>/<kbd>→</kbd>: Move one workspace (virtual desktop) up/down/left/right.
+  - <kbd>Ctrl</kbd>+<kbd>Alt</kbd>+<kbd>Shift</kbd>+<kbd>↑</kbd>/<kbd>↓</kbd>/<kbd>←</kbd>/<kbd>→</kbd> or <kbd>Super</kbd>+<kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>↑</kbd>/<kbd>↓</kbd>/<kbd>←</kbd>/<kbd>→</kbd>: Move window one workspace (virtual desktop) up/down/left/right.
   - <kbd>Super</kbd>+<kbd>B</kbd>: Hide/show window **b**orders.
   - <kbd>Super</kbd>+<kbd>D</kbd>: Show **d**esktop.
   - <kbd>Super</kbd>+<kbd>W</kbd>: Launch default **w**eb browser.
@@ -50,4 +50,4 @@ In addition to the [default GDL software](https://github.com/GoldenDrakeStudios/
 
 ## Notes
 
-If a game exhibits screen-tearing or other issues that might be caused by the window compositor, disable/enable compositing via **Alt+Shift+F12**.
+If a game exhibits screen-tearing or other issues that might be caused by the window compositor, disable/enable compositing via <kbd>Alt</kbd>+<kbd>Shift</kbd>+F12</kbd>.
