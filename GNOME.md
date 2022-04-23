@@ -13,10 +13,10 @@ Shortcut | Effect
 <kbd>Super</kbd>+<kbd>W</kbd> | Launch default **w**eb browser.
 <kbd>Super</kbd>+<kbd>T</kbd> | Launch default **t**erminal (`terminator`).
 <kbd>Shift</kbd>+<kbd>Super</kbd>+<kbd>T</kbd> | Launch a fun alternative **t**erminal ([`cool-retro-term`](https://github.com/Swordfish90/cool-retro-term)).
+<kbd>Super</kbd>+<kbd>F</kbd> | Launch **f**ile manager (`nautilus`).
+<kbd>Super</kbd>+<kbd>E</kbd> | Launch text **e**ditor (`gedit`).
 <kbd>Super</kbd>+<kbd>C</kbd> | Launch **c**alculator (`gnome-calculator`).
 <kbd>Shift</kbd>+<kbd>Super</kbd>+<kbd>C</kbd> | Launch GNOME **c**haracter map to access emojis and other special characters (`gnome-characters`).
-<kbd>Super</kbd>+<kbd>E</kbd> | Launch text **e**ditor (`gedit`).
-<kbd>Super</kbd>+<kbd>F</kbd> | Launch **f**ile manager (`nautilus`).
 <kbd>Super</kbd>+<kbd>S</kbd> | Launch **s**ettings manager.
 <kbd>Super</kbd>+<kbd>L</kbd> | **L**ock screen.
 
@@ -31,7 +31,7 @@ In addition to the [default GDL software](https://github.com/GoldenDrakeStudios/
   - [Baobab](https://wiki.gnome.org/Apps/DiskUsageAnalyzer) for analyzing disk usage.
   - [Cheese](https://wiki.gnome.org/Apps/Cheese) for taking webcam pictures/video with various filters.
   - [Epiphany](https://wiki.gnome.org/Apps/Web) for surfing the web.
-  - [Evince](https://wiki.gnome.org/Apps/Evince) for viewing PDFs, comic books, and various other documents.
+  - [Evince](https://wiki.gnome.org/Apps/Evince) for viewing PDFs, etc.
   - [Eye of GNOME (eog)](https://wiki.gnome.org/Apps/EyeOfGnome) for viewing images.
   - [GNOME Disk Utility](https://wiki.gnome.org/Apps/Disks) for managing storage devices.
   - [GNOME Software](https://wiki.gnome.org/Apps/Software) for managing updates and discovering new (non-AUR) apps to install.

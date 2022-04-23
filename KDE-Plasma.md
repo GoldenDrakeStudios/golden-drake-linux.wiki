@@ -18,12 +18,12 @@ Shortcut | Effect
 <kbd>Super</kbd>+<kbd>B</kbd> | Hide/show window **b**orders.
 <kbd>Super</kbd>+<kbd>D</kbd> | Show **d**esktop.
 <kbd>Super</kbd>+<kbd>W</kbd> | Launch default **w**eb browser.
-<kbd>Super</kbd>+<kbd>C</kbd> | Launch **c**alculator (`kcalc`).
 <kbd>Super</kbd>+<kbd>T</kbd> | Launch default **t**erminal (`konsole`).
 <kbd>Shift</kbd>+<kbd>Super</kbd>+<kbd>T</kbd> | Launch a fun alternative **t**erminal ([`cool-retro-term`](https://github.com/Swordfish90/cool-retro-term)).
+<kbd>Super</kbd>+<kbd>F</kbd> | Launch **f**ile manager (`dolphin`).
 <kbd>Super</kbd>+<kbd>E</kbd> | Launch text **e**ditor (`kate`).
 <kbd>Shift</kbd>+<kbd>Super</kbd>+<kbd>E</kbd> | Launch **e**moji selector.
-<kbd>Super</kbd>+<kbd>F</kbd> | Launch **f**ile manager (`dolphin`).
+<kbd>Super</kbd>+<kbd>C</kbd> | Launch **c**alculator (`kcalc`).
 <kbd>Super</kbd>+<kbd>S</kbd> | Launch **s**ettings manager.
 <kbd>Super</kbd>+<kbd>K</kbd> | **K**ill selected window (`xkill`).
 <kbd>Super</kbd>+<kbd>L</kbd> | **L**ock screen.
@@ -43,7 +43,7 @@ In addition to the [default GDL software](https://github.com/GoldenDrakeStudios/
 
 - Several standard KDE apps, including:
   - [KDE Connect](https://kdeconnect.kde.org/) for seamlessly connecting your PC and smartphone.
-  - [Okular](https://apps.kde.org/okular/) for viewing PDFs, comic books, and various other documents.
+  - [Okular](https://apps.kde.org/okular/) for viewing PDFs, etc.
   - [Gwenview](https://apps.kde.org/gwenview/) for viewing images.
   - [Kamoso](https://apps.kde.org/kamoso/) for taking webcam pictures/video with various filters.
   - [Discover](https://apps.kde.org/discover/) for managing updates and searching for new (non-AUR) apps to install.

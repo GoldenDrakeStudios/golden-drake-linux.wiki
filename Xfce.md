@@ -17,9 +17,9 @@ Shortcut | Effect
 <kbd>Super</kbd>+<kbd>F</kbd> | Launch default **f**ile manager (`thunar`).
 <kbd>Super</kbd>+<kbd>T</kbd> | Launch default **t**erminal (`terminator`).
 <kbd>Shift</kbd>+<kbd>Super</kbd>+<kbd>T</kbd> | Launch a fun alternative **t**erminal ([`cool-retro-term`](https://github.com/Swordfish90/cool-retro-term)).
+<kbd>Super</kbd>+<kbd>E</kbd> | Launch text **e**ditor (`mousepad`).
 <kbd>Super</kbd>+<kbd>C</kbd> | Launch **c**alculator (`galculator`).
 <kbd>Shift</kbd>+<kbd>Super</kbd>+<kbd>C</kbd> | Launch GNOME **c**haracter map to access emojis and other special characters (`gnome-characters`).
-<kbd>Super</kbd>+<kbd>E</kbd> | Launch text **e**ditor (`mousepad`).
 <kbd>Super</kbd>+<kbd>S</kbd> | Launch **s**ettings manager (`xfce4-settings-manager`).
 <kbd>Super</kbd>+<kbd>K</kbd> | **K**ill selected window (`xkill`).
 <kbd>Super</kbd>+<kbd>L</kbd> | **L**ock screen (`xflock4`).
@@ -34,7 +34,7 @@ Shortcut | Effect
 In addition to all the [default GDL software](https://github.com/GoldenDrakeStudios/golden-drake-linux#software), the following packages are installed:
 
 - Most of the [`xfce4-goodies`](https://archlinux.org/groups/x86_64/xfce4-goodies/) group, including [Ristretto](https://docs.xfce.org/apps/ristretto/) for viewing images.
-- [Atril](https://github.com/mate-desktop/atril) for viewing PDFs, comic books, and various other documents.
+- [Atril](https://github.com/mate-desktop/atril) for viewing PDFs, etc.
 - [Cheese](https://wiki.gnome.org/Apps/Cheese) for taking webcam pictures/video with various filters.
 - A few casual GNOME games:
   - [Mines](https://wiki.gnome.org/Apps/Mines)

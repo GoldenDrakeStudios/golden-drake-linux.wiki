@@ -23,10 +23,10 @@ Shortcut | Effect
 <kbd>Super</kbd>+<kbd>W</kbd> | Launch default **w**eb browser.
 <kbd>Super</kbd>+<kbd>T</kbd> | Launch default **t**erminal (`terminator`).
 <kbd>Shift</kbd>+<kbd>Super</kbd>+<kbd>T</kbd> | Launch a fun alternative **t**erminal ([`cool-retro-term`](https://github.com/Swordfish90/cool-retro-term)).
+<kbd>Super</kbd>+<kbd>F</kbd> | Launch **f**ile manager (`nemo`).
+<kbd>Super</kbd>+<kbd>E</kbd> | Launch text **e**ditor (`xed`).
 <kbd>Super</kbd>+<kbd>C</kbd> | Launch **c**alculator (`gnome-calculator`).
 <kbd>Shift</kbd>+<kbd>Super</kbd>+<kbd>C</kbd> | Launch GNOME **c**haracter map to access emojis and other special characters (`gnome-characters`).
-<kbd>Super</kbd>+<kbd>E</kbd> | Launch text **e**ditor (`xed`).
-<kbd>Super</kbd>+<kbd>F</kbd> | Launch **f**ile manager (`nemo`).
 <kbd>Super</kbd>+<kbd>S</kbd> | Launch **s**ettings manager.
 <kbd>Super</kbd>+<kbd>K</kbd> | **K**ill selected window (`xkill`).
 <kbd>Super</kbd>+<kbd>L</kbd> | **L**ock screen.
@@ -38,7 +38,7 @@ Shortcut | Effect
 
 In addition to all the [default GDL software](https://github.com/GoldenDrakeStudios/golden-drake-linux#software), the following packages are installed:
 
-- [Xreader](https://github.com/linuxmint/xreader) for viewing PDFs, comic books, and various other documents.
+- [Xreader](https://github.com/linuxmint/xreader) for viewing PDFs, etc.
 - [Xviewer](https://github.com/linuxmint/xviewer) for viewing images.
 - [Clipit](https://github.com/CristianHenzel/ClipIt/) to serve as a clipboard manager (with history-saving turned off by default).
 - [Cheese](https://wiki.gnome.org/Apps/Cheese) for taking webcam pictures/video with various filters.
