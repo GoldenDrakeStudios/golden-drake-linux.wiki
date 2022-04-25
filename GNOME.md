@@ -31,7 +31,6 @@ In addition to the [default GDL software](https://github.com/GoldenDrakeStudios/
   - [Baobab](https://wiki.gnome.org/Apps/DiskUsageAnalyzer) for analyzing disk usage.
   - [Cheese](https://wiki.gnome.org/Apps/Cheese) for taking webcam pictures/video with various filters.
   - [Epiphany](https://wiki.gnome.org/Apps/Web) for surfing the web.
-  - [Evince](https://wiki.gnome.org/Apps/Evince) for viewing PDFs, etc.
   - [Eye of GNOME (eog)](https://wiki.gnome.org/Apps/EyeOfGnome) for viewing images.
   - [GNOME Disk Utility](https://wiki.gnome.org/Apps/Disks) for managing storage devices.
   - [GNOME Software](https://wiki.gnome.org/Apps/Software) for managing updates and discovering new (non-AUR) apps to install.

@@ -34,7 +34,6 @@ Shortcut | Effect
 In addition to all the [default GDL software](https://github.com/GoldenDrakeStudios/golden-drake-linux#software), the following packages are installed:
 
 - Most of the [`xfce4-goodies`](https://archlinux.org/groups/x86_64/xfce4-goodies/) group, including [Ristretto](https://docs.xfce.org/apps/ristretto/) for viewing images.
-- [Atril](https://github.com/mate-desktop/atril) for viewing PDFs, etc.
 - [Cheese](https://wiki.gnome.org/Apps/Cheese) for taking webcam pictures/video with various filters.
 - A few casual GNOME games:
   - [Mines](https://wiki.gnome.org/Apps/Mines)

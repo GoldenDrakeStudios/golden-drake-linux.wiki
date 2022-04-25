@@ -43,7 +43,6 @@ In addition to the [default GDL software](https://github.com/GoldenDrakeStudios/
 
 - Several standard KDE apps, including:
   - [KDE Connect](https://kdeconnect.kde.org/) for seamlessly connecting your PC and smartphone.
-  - [Okular](https://apps.kde.org/okular/) for viewing PDFs, etc.
   - [Gwenview](https://apps.kde.org/gwenview/) for viewing images.
   - [Kamoso](https://apps.kde.org/kamoso/) for taking webcam pictures/video with various filters.
   - [Discover](https://apps.kde.org/discover/) for managing updates and searching for new (non-AUR) apps to install.

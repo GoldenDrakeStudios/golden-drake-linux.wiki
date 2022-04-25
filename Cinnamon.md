@@ -38,7 +38,6 @@ Shortcut | Effect
 
 In addition to all the [default GDL software](https://github.com/GoldenDrakeStudios/golden-drake-linux#software), the following packages are installed:
 
-- [Xreader](https://github.com/linuxmint/xreader) for viewing PDFs, etc.
 - [Xviewer](https://github.com/linuxmint/xviewer) for viewing images.
 - [Clipit](https://github.com/CristianHenzel/ClipIt/) to serve as a clipboard manager (with history-saving turned off by default).
 - [Cheese](https://wiki.gnome.org/Apps/Cheese) for taking webcam pictures/video with various filters.
