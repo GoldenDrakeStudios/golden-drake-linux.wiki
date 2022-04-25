@@ -9,7 +9,6 @@ Details about custom keyboard shortcuts and other desktop environment customizat
 
 For more general information, please refer to GDL's [README](https://github.com/GoldenDrakeStudios/golden-drake-linux#readme) file.
 
-<p align="center">
 ```
                                .                .
                            ...      .. .          ...
@@ -33,4 +32,3 @@ For more general information, please refer to GDL's [README](https://github.com/
                      '                     ,' .           '
                      .                    ..              .
 ```
-</p>
