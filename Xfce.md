@@ -5,7 +5,7 @@
 ## Customizations
 
 - Red-and-black theme ([Matcha Dark Aliz](https://github.com/vinceliuice/Matcha-gtk-theme)) paired with golden icons ([Surfn Numix](https://github.com/erikdubois/Surfn)) and a golden cursor ([Breeze Amber](https://kver.wordpress.com/2015/01/09/curses-i-mean-cursors/)).
-- Thanks to [`xfce-superkey-git`](https://aur.archlinux.org/packages/xfce-superkey-git/), the <kbd>Super</kbd> key (a.k.a., <kbd>Windows</kbd> key) opens the Whisker Menu without any undesirable side effects. In addition, several keyboard shortcuts have been set up to use the <kbd>Super</kbd> key, including:
+- Thanks to [`xfce-superkey-git`](https://aur.archlinux.org/packages/xfce-superkey-git/), the <kbd>Super</kbd> key (a.k.a., <kbd>Windows</kbd> key) opens the Whisker Menu without any undesirable side effects. In addition, several keyboard shortcuts have been set up to use the <kbd>Super</kbd> key (substitutable by <kbd>Ctrl</kbd>+<kbd>Alt</kbd> in many cases), including:
 
 Shortcut | Effect
 --- | ---
@@ -23,6 +23,17 @@ Shortcut | Effect
 <kbd>Super</kbd>+<kbd>S</kbd> | Launch **s**ettings manager (`xfce4-settings-manager`).
 <kbd>Super</kbd>+<kbd>K</kbd> | **K**ill selected window (`xkill`).
 <kbd>Super</kbd>+<kbd>L</kbd> | **L**ock screen (`xflock4`).
+
+- Screenshot shortcuts have also been expanded and improved, bypassing the GUI:
+
+Shortcut | Effect
+--- | ---
+<kbd>PrtScr</kbd> | Save fullscreen screenshot to Pictures folder.
+<kbd>Ctrl</kbd>+<kbd>PrtScr</kbd> | Copy fullscreen screenshot to clipboard.
+<kbd>Alt</kbd>+<kbd>PrtScr</kbd> | Save active window screenshot to Pictures folder.
+<kbd>Ctrl</kbd>+<kbd>Alt</kbd>+<kbd>PrtScr</kbd> | Copy active window screenshot to clipboard.
+<kbd>Shift</kbd>+<kbd>PrtScr</kbd> | Save selected region screenshot to Pictures folder.
+<kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>PrtScr</kbd> | Copy selected region screenshot to clipboard.
 
 - If a game exhibits screen-tearing or other issues that might be caused by the window compositor, disable/enable compositing via this keyboard shortcut (chosen to match KDE Plasma and avoid anything likely to be typed by accident): <kbd>Alt</kbd>+<kbd>Shift</kbd>+<kbd>F12</kbd>.
 - With compositing enabled, the opacity of (some) windows can be decreased/increased by holding <kbd>Alt</kbd> while scrolling the mouse wheel on the window's title bar.
