@@ -1,6 +1,6 @@
 [Xfce](https://www.xfce.org/) is an especially fast, stable, and lightweight desktop environment which, though old-fashioned in some ways, is highly customizable and offers most (though not quite all) of the features a typical modern user expects. As such, it's particularly well-suited for experienced Linux users hoping to breathe new life into a lower-end PC or get every ounce of performance out of a higher-end machine!
 
-[![Screenshot of GDL's Xfce environment](images/gdl-xfce-small.jpg)](images/gdl-xfce.jpg)
+[![Screenshot of GDL's Xfce environment](images/gdl-xfce-small.jpg)](images/gdl-xfce.jpg "Xfce. Click to enlarge!")
 
 ## Customizations
 
