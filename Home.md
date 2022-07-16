@@ -1,6 +1,6 @@
 Welcome to the [Golden Drake Linux (GDL)](https://goldendrakestudios.com/golden-drake-linux/) wiki!
 
-Details about custom keyboard shortcuts and other desktop environment customizations can be found here:
+Custom keyboard shortcuts and other desktop customizations are detailed here:
 
 - [KDE Plasma](https://github.com/GoldenDrakeStudios/golden-drake-linux/wiki/KDE-Plasma)
 - [GNOME](https://github.com/GoldenDrakeStudios/golden-drake-linux/wiki/GNOME)
