@@ -52,7 +52,7 @@ In addition to all the [default GDL software](https://github.com/GoldenDrakeStud
   - [Sudoku](https://wiki.gnome.org/Apps/Sudoku)
   - [Iagno](https://wiki.gnome.org/action/show/Apps/Reversi) (Reversi/Othello)
   - [Quadrapassel](https://wiki.gnome.org/Apps/Quadrapassel) (Tetris clone)
-- [Gcolor2](http://gcolor2.sourceforge.net/) for selecting on-screen colors.
+- [Gcolor3](https://www.hjdskes.nl/projects/gcolor3/) for selecting on-screen colors.
 - [GNOME Software](https://gitlab.gnome.org/GNOME/gnome-software) for discovering new (non-AUR) apps to install.
 
 ## Notes
