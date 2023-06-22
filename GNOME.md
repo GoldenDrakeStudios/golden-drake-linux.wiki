@@ -36,8 +36,8 @@ In addition to the [default GDL software](https://github.com/GoldenDrakeStudios/
   - [GNOME Software](https://wiki.gnome.org/Apps/Software) for managing updates and discovering new (non-AUR) apps to install.
 - A few GNOME extensions, including:
   - [App Indicator](https://extensions.gnome.org/extension/615/appindicator-support/)
-  - [Clipboard Indicator](https://extensions.gnome.org/extension/779/clipboard-indicator/)
   - [GameMode Indicator](https://extensions.gnome.org/extension/1852/gamemode/)
+  - [Pano](https://extensions.gnome.org/extension/5278/pano/) (next-gen clipboard manager)
 - A handful of casual GNOME games:
   - [Mines](https://wiki.gnome.org/Apps/Mines)
   - [Nibbles](https://wiki.gnome.org/Apps/Nibbles)
