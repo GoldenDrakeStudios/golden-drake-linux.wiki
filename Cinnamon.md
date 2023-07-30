@@ -47,8 +47,7 @@ In addition to all the [default GDL software](https://github.com/GoldenDrakeStud
   - [Sudoku](https://wiki.gnome.org/Apps/Sudoku)
   - [Iagno](https://wiki.gnome.org/action/show/Apps/Reversi) (Reversi/Othello)
   - [Quadrapassel](https://wiki.gnome.org/Apps/Quadrapassel) (Tetris clone)
-- [GNOME Software](https://gitlab.gnome.org/GNOME/gnome-software) for discovering new (non-AUR) apps to install.
 
 ## Notes
 
-- [GNOME Software](https://gitlab.gnome.org/GNOME/gnome-software) works well for installing/uninstalling apps, but the "Updates" feature may not work in Cinnamon. To update your system, type `yay` in a terminal.
+- To update your system, type `yay` in a terminal.

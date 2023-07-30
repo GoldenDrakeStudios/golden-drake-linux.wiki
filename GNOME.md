@@ -33,7 +33,7 @@ In addition to the [default GDL software](https://github.com/GoldenDrakeStudios/
   - [Epiphany](https://wiki.gnome.org/Apps/Web) for surfing the web.
   - [Eye of GNOME (eog)](https://wiki.gnome.org/Apps/EyeOfGnome) for viewing images.
   - [GNOME Disk Utility](https://wiki.gnome.org/Apps/Disks) for managing storage devices.
-  - [GNOME Software](https://wiki.gnome.org/Apps/Software) for managing updates and discovering new (non-AUR) apps to install.
+  - [GNOME Software](https://wiki.gnome.org/Apps/Software) for discovering new (non-AUR) apps of interest.
 - A few GNOME extensions, including:
   - [App Indicator](https://extensions.gnome.org/extension/615/appindicator-support/)
   - [GameMode Indicator](https://extensions.gnome.org/extension/1852/gamemode/)
@@ -49,4 +49,5 @@ In addition to the [default GDL software](https://github.com/GoldenDrakeStudios/
 
 ## Notes
 
-- Some settings aren't available through GNOME Settings, but can be accessed through GNOME Tweaks or GNOME Extensions.
+- To update your system, type `yay` in a terminal.
+- Some options unavailable in GNOME Settings may be found in GNOME Tweaks or GNOME Extensions.

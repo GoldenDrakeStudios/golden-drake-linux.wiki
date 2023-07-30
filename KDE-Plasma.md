@@ -45,7 +45,7 @@ In addition to the [default GDL software](https://github.com/GoldenDrakeStudios/
   - [KDE Connect](https://kdeconnect.kde.org/) for seamlessly connecting your PC and smartphone.
   - [Gwenview](https://apps.kde.org/gwenview/) for viewing images.
   - [Kamoso](https://apps.kde.org/kamoso/) for taking webcam pictures/video with various filters.
-  - [Discover](https://apps.kde.org/discover/) for managing updates and searching for new (non-AUR) apps to install.
+  - [Discover](https://apps.kde.org/discover/) for finding new (non-AUR) apps of interest.
 - A handful of casual [KDE games](https://apps.kde.org/categories/games/):
   - [KBlocks](https://apps.kde.org/kblocks/) (Tetris clone)
   - [KBreakout](https://games.kde.org/games/kbreakout/)
@@ -57,4 +57,5 @@ In addition to the [default GDL software](https://github.com/GoldenDrakeStudios/
 
 ## Notes
 
-If a game exhibits screen-tearing or other issues that might be caused by the window compositor, disable/enable compositing via <kbd>Alt</kbd>+<kbd>Shift</kbd>+<kbd>F12</kbd>.
+- To update your system, type `yay` in a terminal.
+- If a game exhibits screen-tearing or other issues that might be caused by the window compositor, disable/enable compositing via <kbd>Alt</kbd>+<kbd>Shift</kbd>+<kbd>F12</kbd>.

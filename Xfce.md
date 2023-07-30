@@ -5,7 +5,7 @@
 ## Customizations
 
 - Red-and-black theme ([Matcha Dark Aliz](https://github.com/vinceliuice/Matcha-gtk-theme)) paired with golden icons ([Surfn Numix](https://github.com/erikdubois/Surfn)) and a golden cursor ([Breeze Amber](https://kver.wordpress.com/2015/01/09/curses-i-mean-cursors/)).
-- Thanks to [`xfce-superkey-git`](https://aur.archlinux.org/packages/xfce-superkey-git/), the <kbd>Super</kbd> key (a.k.a., <kbd>Windows</kbd> key) opens the Whisker Menu without any undesirable side effects. In addition, several keyboard shortcuts have been set up to use the <kbd>Super</kbd> key (substitutable by <kbd>Ctrl</kbd>+<kbd>Alt</kbd> in many cases), including:
+- Thanks to [`xfce-superkey-git`](https://aur.archlinux.org/packages/xfce-superkey-git/), the <kbd>Super</kbd> key (a.k.a., <kbd>Windows</kbd> key) opens the Whisker Menu without any undesirable side effects. In addition, several keyboard shortcuts have been set up to use the <kbd>Super</kbd> key:
 
 Shortcut | Effect
 --- | ---
@@ -53,10 +53,9 @@ In addition to all the [default GDL software](https://github.com/GoldenDrakeStud
   - [Iagno](https://wiki.gnome.org/action/show/Apps/Reversi) (Reversi/Othello)
   - [Quadrapassel](https://wiki.gnome.org/Apps/Quadrapassel) (Tetris clone)
 - [Gcolor3](https://www.hjdskes.nl/projects/gcolor3/) for selecting on-screen colors.
-- [GNOME Software](https://gitlab.gnome.org/GNOME/gnome-software) for discovering new (non-AUR) apps to install.
 
 ## Notes
 
-- [GNOME Software](https://gitlab.gnome.org/GNOME/gnome-software) works well for installing/uninstalling apps, but the "Updates" feature may not work in Xfce. To update your system, type `yay` in a terminal.
+- To update your system, type `yay` in a terminal.
 - Although there is a GUI for adjusting the time zone of the desktop clock, there isn't a GUI for changing the actual system time zone. If you ever need to change it, open a terminal and use this command: `timedatectl set-timezone [Region/City]` (use tab-completion to see available options).
 - There is no GUI for creating additional user accounts. For advice on how to add a new user via the terminal, please refer to [this ArchWiki article](https://wiki.archlinux.org/title/Users_and_groups#Example_adding_a_user).
