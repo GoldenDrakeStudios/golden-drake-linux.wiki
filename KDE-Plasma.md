@@ -22,7 +22,7 @@ Shortcut | Effect
 <kbd>Shift</kbd>+<kbd>Super</kbd>+<kbd>T</kbd> | Launch a fun alternative **t**erminal ([`cool-retro-term`](https://github.com/Swordfish90/cool-retro-term)).
 <kbd>Super</kbd>+<kbd>F</kbd> | Launch **f**ile manager (`dolphin`).
 <kbd>Super</kbd>+<kbd>E</kbd> | Launch text **e**ditor (`kate`).
-<kbd>Shift</kbd>+<kbd>Super</kbd>+<kbd>E</kbd> | Launch **e**moji selector.
+<kbd>Super</kbd>+<kbd>.</kbd> | Launch emoji selector.
 <kbd>Super</kbd>+<kbd>C</kbd> | Launch **c**alculator (`kcalc`).
 <kbd>Super</kbd>+<kbd>S</kbd> | Launch **s**ettings manager.
 <kbd>Super</kbd>+<kbd>K</kbd> | **K**ill selected window (`xkill`).
