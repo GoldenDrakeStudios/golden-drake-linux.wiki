@@ -28,7 +28,7 @@ Shortcut | Effect
 <kbd>Super</kbd>+<kbd>K</kbd> | **K**ill selected window (`xkill`).
 <kbd>Super</kbd>+<kbd>L</kbd> | **L**ock screen.
 
-- Two keyboard shortcuts have also been added to the terminal emulator [Konsole](https://konsole.kde.org/) to assist those accustomed to [Terminator](https://wiki.archlinux.org/title/Terminator):
+- Two keyboard shortcuts are also added to the terminal emulator [Konsole](https://konsole.kde.org/) to assist those accustomed to [Terminator](https://wiki.archlinux.org/title/Terminator):
 
 Shortcut | Effect
 --- | ---

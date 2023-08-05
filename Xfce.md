@@ -5,7 +5,7 @@
 ## Customizations
 
 - Red-and-black theme ([Matcha Dark Aliz](https://github.com/vinceliuice/Matcha-gtk-theme)) paired with golden icons ([Surfn Numix](https://github.com/erikdubois/Surfn)) and a golden cursor ([Breeze Amber](https://kver.wordpress.com/2015/01/09/curses-i-mean-cursors/)).
-- Thanks to [`xfce-superkey-git`](https://aur.archlinux.org/packages/xfce-superkey-git/), the <kbd>Super</kbd> key (a.k.a., <kbd>Windows</kbd> key) opens the Whisker Menu without any undesirable side effects. In addition, several keyboard shortcuts have been set up to use the <kbd>Super</kbd> key:
+- Thanks to [`xfce-superkey-git`](https://aur.archlinux.org/packages/xfce-superkey-git/), the <kbd>Super</kbd> key (a.k.a., <kbd>Windows</kbd> key) opens the Whisker Menu without any undesirable side effects. In addition, several keyboard shortcuts are set up to use the <kbd>Super</kbd> key:
 
 Shortcut | Effect
 --- | ---
@@ -24,7 +24,7 @@ Shortcut | Effect
 <kbd>Super</kbd>+<kbd>K</kbd> | **K**ill selected window (`xkill`).
 <kbd>Super</kbd>+<kbd>L</kbd> | **L**ock screen (`xflock4`).
 
-- Screenshot shortcuts have also been expanded and improved, bypassing the GUI:
+- Screenshot shortcuts are also expanded and improved, bypassing the GUI:
 
 Shortcut | Effect
 --- | ---
@@ -37,7 +37,7 @@ Shortcut | Effect
 
 - If a game exhibits screen-tearing or other issues that might be caused by the window compositor, disable/enable compositing via this keyboard shortcut (chosen to match KDE Plasma and avoid anything likely to be typed by accident): <kbd>Alt</kbd>+<kbd>Shift</kbd>+<kbd>F12</kbd>.
 - With compositing enabled, the opacity of (some) windows can be decreased/increased by holding <kbd>Alt</kbd> while scrolling the mouse wheel on the window's title bar.
-- The default terminal emulator has been set to [Terminator](https://wiki.archlinux.org/title/Terminator) to take advantage of its ability to split the terminal vertically, <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>E</kbd>, and horizontally, <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>O</kbd>. The [Xfce Terminal](https://docs.xfce.org/apps/terminal/start) is still available as a backup and, of course, you can easily install your own favorite terminal.
+- [Terminator](https://wiki.archlinux.org/title/Terminator) is set as the default terminal emulator to take advantage of its ability to split vertically, <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>E</kbd>, and horizontally, <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>O</kbd>. The [Xfce Terminal](https://docs.xfce.org/apps/terminal/start) is still available as a backup and, of course, you can easily install your own favorite terminal.
 - To avoid annoyance, the standard "alert bell/beep" is disabled and the behavior of highlighting text by holding <kbd>Shift</kbd> while using numpad keys is adjusted to suit most modern users' expectations. These settings occur at login courtesy of the [`.xprofile`](https://github.com/GoldenDrakeStudios/golden-drake-linux/blob/master/extra/xfce/.xprofile) file, which can be modified if desired. Settings for [IBus keyboard input](https://wiki.archlinux.org/title/IBus) are also added to `.xprofile` if any IBus software is selected during installation (e.g., for typing in Chinese, Japanese, or Korean).
 
 ## Software
