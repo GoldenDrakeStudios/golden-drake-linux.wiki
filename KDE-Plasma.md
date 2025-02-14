@@ -4,7 +4,7 @@
 
 ## Customizations
 
-- Red-and-black theme ([Matchama Dark Aliz](https://gitlab.com/cscs/matchama-kde)) paired with neon icons ([BeautyLine](https://store.kde.org/p/1425426/)) and a golden cursor ([Breeze Amber](https://kver.wordpress.com/2015/01/09/curses-i-mean-cursors/)).
+- Red-and-black theme ([Matchama Dark Aliz](https://aur.archlinux.org/packages/plasma5-themes-matchama)), neon icons ([BeautyLine](https://aur.archlinux.org/packages/beautyline)), and a golden cursor ([Breeze Amber](https://kver.wordpress.com/2015/01/09/curses-i-mean-cursors/)).
 - Keyboard shortcuts (note that <kbd>Super</kbd> is called <kbd>Meta</kbd> in KDE settings):
 
 Shortcut | Effect
@@ -15,25 +15,22 @@ Shortcut | Effect
 <kbd>Shift</kbd>+<kbd>🔆⇧</kbd>/<kbd>🔅⇩</kbd> | Increase/decrease window opacity (alternatively, scroll the mouse wheel on the window's title bar).
 <kbd>Ctrl</kbd>+<kbd>Alt</kbd>+<kbd>↑</kbd>/<kbd>↓</kbd>/<kbd>←</kbd>/<kbd>→</kbd><br>or<br><kbd>Super</kbd>+<kbd>Ctrl</kbd>+<kbd>↑</kbd>/<kbd>↓</kbd>/<kbd>←</kbd>/<kbd>→</kbd> | Move one workspace (virtual desktop) up/down/left/right.
 <kbd>Ctrl</kbd>+<kbd>Alt</kbd>+<kbd>Shift</kbd>+<kbd>↑</kbd>/<kbd>↓</kbd>/<kbd>←</kbd>/<kbd>→</kbd><br>or<br><kbd>Super</kbd>+<kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>↑</kbd>/<kbd>↓</kbd>/<kbd>←</kbd>/<kbd>→</kbd> | Move window one workspace (virtual desktop) up/down/left/right.
-<kbd>Super</kbd>+<kbd>B</kbd> | Hide/show window **b**orders.
-<kbd>Super</kbd>+<kbd>D</kbd> | Show **d**esktop.
-<kbd>Super</kbd>+<kbd>W</kbd> | Launch default **w**eb browser.
-<kbd>Super</kbd>+<kbd>T</kbd> | Launch default **t**erminal (`konsole`).
-<kbd>Shift</kbd>+<kbd>Super</kbd>+<kbd>T</kbd> | Launch a fun alternative **t**erminal ([`cool-retro-term`](https://github.com/Swordfish90/cool-retro-term)).
-<kbd>Super</kbd>+<kbd>F</kbd> | Launch **f**ile manager (`dolphin`).
-<kbd>Super</kbd>+<kbd>E</kbd> | Launch text **e**ditor (`kate`).
+<kbd>Super</kbd>+<kbd>D</kbd> | Show desktop.
+<kbd>Super</kbd>+<kbd>T</kbd> | Launch default terminal (`konsole`).
+<kbd>Super</kbd>+<kbd>F</kbd> | Launch file manager (`dolphin`).
 <kbd>Super</kbd>+<kbd>.</kbd> | Launch emoji selector.
-<kbd>Super</kbd>+<kbd>C</kbd> | Launch **c**alculator (`kcalc`).
-<kbd>Super</kbd>+<kbd>S</kbd> | Launch **s**ettings manager.
-<kbd>Super</kbd>+<kbd>K</kbd> | **K**ill selected window (`xkill`).
-<kbd>Super</kbd>+<kbd>L</kbd> | **L**ock screen.
+<kbd>Super</kbd>+<kbd>C</kbd> | Launch calculator (`kcalc`).
+<kbd>Super</kbd>+<kbd>S</kbd> | Launch settings manager.
+<kbd>Super</kbd>+<kbd>K</kbd> | Kill selected window (`xkill`).
+<kbd>Super</kbd>+<kbd>L</kbd> | Lock screen.
 
-- Two keyboard shortcuts are also added to the terminal emulator [Konsole](https://konsole.kde.org/) to assist those accustomed to [Terminator](https://wiki.archlinux.org/title/Terminator):
+- A few keyboard shortcuts are also added to the terminal emulator [Konsole](https://konsole.kde.org/) to assist those accustomed to [Terminator](https://wiki.archlinux.org/title/Terminator):
 
 Shortcut | Effect
 --- | ---
 <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>E</kbd> | Split the terminal vertically.
 <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>O</kbd> | Split the terminal horizontally.
+<kbd>Alt</kbd>+<kbd>↑</kbd><kbd>↓</kbd><kbd>←</kbd><kbd>→</kbd> | Shift active focus up/down/left/right (while terminal is split).
 
 - Finally, the behavior of highlighting text by holding <kbd>Shift</kbd> while using numpad keys is adjusted to suit most modern users' expectations.
 
@@ -57,5 +54,5 @@ In addition to the [default GDL software](https://github.com/GoldenDrakeStudios/
 
 ## Notes
 
-- To update your system, type `yay` in a terminal.
+- To update your system, type `yayup` in a terminal.
 - If a game exhibits screen-tearing or other issues that might be caused by the window compositor, disable/enable compositing via <kbd>Alt</kbd>+<kbd>Shift</kbd>+<kbd>F12</kbd>.

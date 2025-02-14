@@ -4,7 +4,7 @@
 
 ## Customizations
 
-- Red-and-black theme ([Matcha Dark Aliz](https://github.com/vinceliuice/Matcha-gtk-theme)) paired with golden icons ([Surfn Numix](https://github.com/erikdubois/Surfn)) and a golden cursor ([Breeze Amber](https://kver.wordpress.com/2015/01/09/curses-i-mean-cursors/)).
+- Red-and-black theme ([Matcha Dark Aliz](https://aur.archlinux.org/packages/matcha-gtk-theme)), neon icons ([BeautyLine](https://aur.archlinux.org/packages/beautyline)), and a golden cursor ([Breeze Amber](https://kver.wordpress.com/2015/01/09/curses-i-mean-cursors/)).
 - Thanks to [`xfce-superkey-git`](https://aur.archlinux.org/packages/xfce-superkey-git/), the <kbd>Super</kbd> key (a.k.a., <kbd>Windows</kbd> key) opens the Whisker Menu without any undesirable side effects. In addition, several keyboard shortcuts are set up to use the <kbd>Super</kbd> key:
 
 Shortcut | Effect
@@ -12,17 +12,17 @@ Shortcut | Effect
 <kbd>Super</kbd>+<kbd>↑</kbd> | Maximize window.
 <kbd>Super</kbd>+<kbd>↓</kbd> | Minimize window.
 <kbd>Super</kbd>+<kbd>←</kbd>/<kbd>→</kbd> | Tile window to the left/right (<kbd>Super</kbd> can also be used with numpad keys for tiling to the corners and top/bottom of the screen).
-<kbd>Super</kbd>+<kbd>D</kbd> | Show **d**esktop.
-<kbd>Super</kbd>+<kbd>W</kbd> | Launch default **w**eb browser.
-<kbd>Super</kbd>+<kbd>F</kbd> | Launch default **f**ile manager (`thunar`).
-<kbd>Super</kbd>+<kbd>T</kbd> | Launch default **t**erminal (`terminator`).
-<kbd>Shift</kbd>+<kbd>Super</kbd>+<kbd>T</kbd> | Launch a fun alternative **t**erminal ([`cool-retro-term`](https://github.com/Swordfish90/cool-retro-term)).
-<kbd>Super</kbd>+<kbd>E</kbd> | Launch text **e**ditor (`mousepad`).
-<kbd>Super</kbd>+<kbd>C</kbd> | Launch **c**alculator (`galculator`).
-<kbd>Shift</kbd>+<kbd>Super</kbd>+<kbd>C</kbd> | Launch GNOME **c**haracter map to access emojis and other special characters (`gnome-characters`).
-<kbd>Super</kbd>+<kbd>S</kbd> | Launch **s**ettings manager (`xfce4-settings-manager`).
-<kbd>Super</kbd>+<kbd>K</kbd> | **K**ill selected window (`xkill`).
-<kbd>Super</kbd>+<kbd>L</kbd> | **L**ock screen (`xflock4`).
+<kbd>Super</kbd>+<kbd>D</kbd> | Show desktop.
+<kbd>Super</kbd>+<kbd>W</kbd> | Launch default web browser.
+<kbd>Super</kbd>+<kbd>F</kbd> | Launch default file manager (`thunar`).
+<kbd>Super</kbd>+<kbd>T</kbd> | Launch default terminal (`terminator`).
+<kbd>Shift</kbd>+<kbd>Super</kbd>+<kbd>T</kbd> | Launch a fun alternative terminal ([`cool-retro-term`](https://github.com/Swordfish90/cool-retro-term)).
+<kbd>Super</kbd>+<kbd>E</kbd> | Launch text editor (`mousepad`).
+<kbd>Super</kbd>+<kbd>C</kbd> | Launch calculator (`galculator`).
+<kbd>Shift</kbd>+<kbd>Super</kbd>+<kbd>C</kbd> | Launch GNOME character map to access emojis and other special characters (`gnome-characters`).
+<kbd>Super</kbd>+<kbd>S</kbd> | Launch settings manager (`xfce4-settings-manager`).
+<kbd>Super</kbd>+<kbd>K</kbd> | Kill selected window (`xkill`).
+<kbd>Super</kbd>+<kbd>L</kbd> | Lock screen (`xflock4`).
 
 - Screenshot shortcuts are also expanded and improved, bypassing the GUI:
 
@@ -56,6 +56,6 @@ In addition to all the [default GDL software](https://github.com/GoldenDrakeStud
 
 ## Notes
 
-- To update your system, type `yay` in a terminal.
+- To update your system, type `yayup` in a terminal.
 - Although there is a GUI for adjusting the time zone of the desktop clock, there isn't a GUI for changing the actual system time zone. If you ever need to change it, open a terminal and use this command: `timedatectl set-timezone [Region/City]` (use tab-completion to see available options).
 - There is no GUI for creating additional user accounts. For advice on how to add a new user via the terminal, please refer to [this ArchWiki article](https://wiki.archlinux.org/title/Users_and_groups#Example_adding_a_user).
