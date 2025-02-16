@@ -21,7 +21,7 @@ Shortcut | Effect
 <kbd>Super</kbd>+<kbd>.</kbd> | Launch emoji selector.
 <kbd>Super</kbd>+<kbd>C</kbd> | Launch calculator (`kcalc`).
 <kbd>Super</kbd>+<kbd>S</kbd> | Launch settings manager.
-<kbd>Super</kbd>+<kbd>K</kbd> | Kill selected window (`xkill`; Xorg only).
+<kbd>Super</kbd>+<kbd>K</kbd> | Kill selected window (Xorg only).
 <kbd>Super</kbd>+<kbd>L</kbd> | Lock screen.
 
 - A few keyboard shortcuts are also added to the terminal emulator [Konsole](https://konsole.kde.org/) to assist those accustomed to [Terminator](https://wiki.archlinux.org/title/Terminator):
@@ -42,7 +42,7 @@ In addition to the [default GDL software](https://github.com/GoldenDrakeStudios/
   - [KDE Connect](https://kdeconnect.kde.org/) for seamlessly connecting your PC and smartphone.
   - [Gwenview](https://apps.kde.org/gwenview/) for viewing images.
   - [Kamoso](https://apps.kde.org/kamoso/) for taking webcam pictures/video with various filters.
-  - [Discover](https://apps.kde.org/discover/) for finding new (non-AUR) apps of interest. Installation should still be handled via terminal (`pacman` or `yay`).
+  - [Discover](https://apps.kde.org/discover/) for finding new (non-AUR) apps of interest. Installation and updates should still be handled via terminal (`pacman` or `yay`).
 - A handful of casual [KDE games](https://apps.kde.org/categories/games/):
   - [KBlocks](https://apps.kde.org/kblocks/) (Tetris clone)
   - [KBreakout](https://games.kde.org/games/kbreakout/)

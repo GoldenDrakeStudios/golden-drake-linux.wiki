@@ -18,10 +18,10 @@ Shortcut | Effect
 <kbd>Super</kbd>+<kbd>C</kbd> | Launch calculator (`gnome-calculator`).
 <kbd>Shift</kbd>+<kbd>Super</kbd>+<kbd>C</kbd> | Launch GNOME character map to access emojis and other special characters (`gnome-characters`).
 <kbd>Super</kbd>+<kbd>S</kbd> | Launch settings manager.
-<kbd>Super</kbd>+<kbd>K</kbd> | Kill selected window (`xkill`; Xorg only).
+<kbd>Super</kbd>+<kbd>K</kbd> | Kill selected window (Xorg only).
 <kbd>Super</kbd>+<kbd>L</kbd> | Lock screen.
 
-- The default terminal emulator is set to [Terminator](https://wiki.archlinux.org/title/Terminator) to take advantage of its ability to split the terminal vertically (<kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>E</kbd>) and horizontally (<kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>O</kbd>). The [GNOME Terminal](https://gitlab.gnome.org/GNOME/gnome-terminal) is still available as a backup and, of course, you can easily install your own favorite terminal.
+- [Terminator](https://wiki.archlinux.org/title/Terminator) is set as the default terminal emulator to take advantage of its ability to split vertically (<kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>E</kbd>) and horizontally (<kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>O</kbd>). The [GNOME Terminal](https://gitlab.gnome.org/GNOME/gnome-terminal) is still available as a backup and, of course, you can easily install your own favorite terminal.
 - Finally, the behavior of highlighting text by holding <kbd>Shift</kbd> while using numpad keys is adjusted to suit most modern users' expectations.
 
 ## Software
@@ -34,7 +34,7 @@ In addition to the [default GDL software](https://github.com/GoldenDrakeStudios/
   - [Epiphany](https://wiki.gnome.org/Apps/Web) for surfing the web.
   - [Eye of GNOME (eog)](https://wiki.gnome.org/Apps/EyeOfGnome) for viewing images.
   - [GNOME Disk Utility](https://wiki.gnome.org/Apps/Disks) for managing storage devices.
-  - [GNOME Software](https://wiki.gnome.org/Apps/Software) for discovering new (non-AUR) apps of interest. Installation should still be handled via terminal (`pacman` or `yay`).
+  - [GNOME Software](https://wiki.gnome.org/Apps/Software) for discovering new (non-AUR) apps of interest. Installation and updates should still be handled via terminal (`pacman` or `yay`).
 - A few GNOME extensions, including:
   - [App Indicator](https://extensions.gnome.org/extension/615/appindicator-support/)
   - [Dash to Panel](https://extensions.gnome.org/extension/1160/dash-to-panel/)

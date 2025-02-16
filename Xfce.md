@@ -5,7 +5,7 @@
 ## Customizations
 
 - Red-and-black theme ([Matcha Dark Aliz](https://aur.archlinux.org/packages/matcha-gtk-theme)), neon icons ([BeautyLine](https://aur.archlinux.org/packages/beautyline)), and a golden cursor ([Breeze Amber](https://kver.wordpress.com/2015/01/09/curses-i-mean-cursors/)).
-- Thanks to [`xfce-superkey-git`](https://aur.archlinux.org/packages/xfce-superkey-git/), the <kbd>Super</kbd> key (a.k.a., <kbd>Windows</kbd> key) opens the Whisker Menu without any undesirable side effects. In addition, several keyboard shortcuts are set up to use the <kbd>Super</kbd> key:
+- Thanks to [`xfce-superkey-git`](https://aur.archlinux.org/packages/xfce-superkey-git/), the <kbd>Super</kbd> key (a.k.a., <kbd>Windows</kbd> key) opens the Whisker Menu without any undesirable side effects (only for Xorg, however, not Wayland). In addition, several keyboard shortcuts are set up to use the <kbd>Super</kbd> key:
 
 Shortcut | Effect
 --- | ---
@@ -21,7 +21,7 @@ Shortcut | Effect
 <kbd>Super</kbd>+<kbd>C</kbd> | Launch calculator (`galculator`).
 <kbd>Shift</kbd>+<kbd>Super</kbd>+<kbd>C</kbd> | Launch GNOME character map to access emojis and other special characters (`gnome-characters`).
 <kbd>Super</kbd>+<kbd>S</kbd> | Launch settings manager (`xfce4-settings-manager`).
-<kbd>Super</kbd>+<kbd>K</kbd> | Kill selected window (`xkill`; Xorg only).
+<kbd>Super</kbd>+<kbd>K</kbd> | Kill selected window (Xorg only).
 <kbd>Super</kbd>+<kbd>L</kbd> | Lock screen (`xflock4`).
 
 - Screenshot shortcuts are also expanded and improved, bypassing the GUI:
@@ -57,5 +57,5 @@ In addition to all the [default GDL software](https://github.com/GoldenDrakeStud
 ## Notes
 
 - To update your system, type `yayup` in a terminal.
-- Although there is a GUI for adjusting the time zone of the desktop clock, there isn't a GUI for changing the actual system time zone. If you ever need to change it, open a terminal and use this command: `timedatectl set-timezone [Region/City]` (use tab-completion to see available options).
+- Though there is a GUI for adjusting the time zone of the desktop clock, there is no GUI for changing the actual system time zone. If you need to change it, open a terminal and run `timedatectl set-timezone [Region/City]` (use tab-completion to see available options).
 - There is no GUI for creating additional user accounts. For advice on how to add a new user via the terminal, please refer to [this ArchWiki article](https://wiki.archlinux.org/title/Users_and_groups#Example_adding_a_user).

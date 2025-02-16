@@ -5,11 +5,6 @@
 ## Customizations
 
 - Red-and-black theme ([Matcha Dark Aliz](https://aur.archlinux.org/packages/matcha-gtk-theme)), neon icons ([BeautyLine](https://aur.archlinux.org/packages/beautyline)), and a golden cursor ([Breeze Amber](https://kver.wordpress.com/2015/01/09/curses-i-mean-cursors/)).
-- A few "spices" (applets) are pre-installed and configured, including:
-  - [CPU Temperature Indicator](https://cinnamon-spices.linuxmint.com/applets/view/106)
-  - [Color Picker](https://cinnamon-spices.linuxmint.com/applets/view/179)
-  - [World Clock Calendar](https://cinnamon-spices.linuxmint.com/applets/view/108) (to replace the more basic clock/calendar)
-  - [Spices Update](https://cinnamon-spices.linuxmint.com/applets/view/309) (to assist in updating applets and other "spices")
 - Keyboard shortcuts:
 
 Shortcut | Effect
@@ -27,7 +22,7 @@ Shortcut | Effect
 <kbd>Super</kbd>+<kbd>C</kbd> | Launch calculator (`gnome-calculator`).
 <kbd>Shift</kbd>+<kbd>Super</kbd>+<kbd>C</kbd> | Launch GNOME character map to access emojis and other special characters (`gnome-characters`).
 <kbd>Super</kbd>+<kbd>S</kbd> | Launch settings manager.
-<kbd>Super</kbd>+<kbd>K</kbd> | Kill selected window (`xkill`; Xorg only).
+<kbd>Super</kbd>+<kbd>K</kbd> | Kill selected window (Xorg only).
 <kbd>Super</kbd>+<kbd>L</kbd> | Lock screen.
 
 - [Terminator](https://wiki.archlinux.org/title/Terminator) is set as the default terminal emulator to take advantage of its ability to split vertically (<kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>E</kbd>) and horizontally (<kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>O</kbd>).
