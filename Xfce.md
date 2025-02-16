@@ -21,7 +21,7 @@ Shortcut | Effect
 <kbd>Super</kbd>+<kbd>C</kbd> | Launch calculator (`galculator`).
 <kbd>Shift</kbd>+<kbd>Super</kbd>+<kbd>C</kbd> | Launch GNOME character map to access emojis and other special characters (`gnome-characters`).
 <kbd>Super</kbd>+<kbd>S</kbd> | Launch settings manager (`xfce4-settings-manager`).
-<kbd>Super</kbd>+<kbd>K</kbd> | Kill selected window (`xkill`).
+<kbd>Super</kbd>+<kbd>K</kbd> | Kill selected window (`xkill`; Xorg only).
 <kbd>Super</kbd>+<kbd>L</kbd> | Lock screen (`xflock4`).
 
 - Screenshot shortcuts are also expanded and improved, bypassing the GUI:
@@ -37,7 +37,7 @@ Shortcut | Effect
 
 - If a game exhibits screen-tearing or other issues that might be caused by the window compositor, disable/enable compositing via this keyboard shortcut (chosen to match KDE Plasma and avoid anything likely to be typed by accident): <kbd>Alt</kbd>+<kbd>Shift</kbd>+<kbd>F12</kbd>.
 - With compositing enabled, the opacity of (some) windows can be decreased/increased by holding <kbd>Alt</kbd> while scrolling the mouse wheel on the window's title bar.
-- [Terminator](https://wiki.archlinux.org/title/Terminator) is set as the default terminal emulator to take advantage of its ability to split vertically, <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>E</kbd>, and horizontally, <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>O</kbd>. The [Xfce Terminal](https://docs.xfce.org/apps/terminal/start) is still available as a backup and, of course, you can easily install your own favorite terminal.
+- [Terminator](https://wiki.archlinux.org/title/Terminator) is set as the default terminal emulator to take advantage of its ability to split vertically (<kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>E</kbd>) and horizontally (<kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>O</kbd>). The [Xfce Terminal](https://docs.xfce.org/apps/terminal/start) is still available as a backup and, of course, you can easily install your own favorite terminal.
 - To avoid annoyance, the standard "alert bell/beep" is disabled and the behavior of highlighting text by holding <kbd>Shift</kbd> while using numpad keys is adjusted to suit most modern users' expectations. These settings occur at login courtesy of the [`.xprofile`](https://github.com/GoldenDrakeStudios/golden-drake-linux/blob/master/extra/xfce/.xprofile) file, which can be modified if desired. Settings for [IBus keyboard input](https://wiki.archlinux.org/title/IBus) are also added to `.xprofile` if any IBus software is selected during installation (e.g., for typing in Chinese, Japanese, or Korean).
 
 ## Software

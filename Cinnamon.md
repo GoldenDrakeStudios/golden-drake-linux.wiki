@@ -1,4 +1,4 @@
-[Cinnamon](https://cinnamon-spices.linuxmint.com/) is an excellent desktop environment that strikes a nice balance: it's lighter and more customizable than GNOME and more modern and feature-rich than Xfce, yet it won't overwhelm you with options the way KDE Plasma might. If you just want a convenient, traditional environment and don't need lots of bells and whistles, this could be the perfect fit!
+[Cinnamon](https://cinnamon-spices.linuxmint.com/) is a desktop environment that strikes a nice balance: it's lighter and more easily customizable than GNOME and more modern and feature-rich than Xfce, yet it won't overwhelm you with options the way KDE Plasma might. If you just want a convenient, traditional environment and don't need lots of bells and whistles, this could be the perfect fit!
 
 [![Screenshot of GDL's Cinnamon environment](images/gdl-cinnamon-small.jpg)](images/gdl-cinnamon.jpg "Cinnamon. Click to enlarge!")
 
@@ -27,10 +27,10 @@ Shortcut | Effect
 <kbd>Super</kbd>+<kbd>C</kbd> | Launch calculator (`gnome-calculator`).
 <kbd>Shift</kbd>+<kbd>Super</kbd>+<kbd>C</kbd> | Launch GNOME character map to access emojis and other special characters (`gnome-characters`).
 <kbd>Super</kbd>+<kbd>S</kbd> | Launch settings manager.
-<kbd>Super</kbd>+<kbd>K</kbd> | Kill selected window (`xkill`).
+<kbd>Super</kbd>+<kbd>K</kbd> | Kill selected window (`xkill`; Xorg only).
 <kbd>Super</kbd>+<kbd>L</kbd> | Lock screen.
 
-- [Terminator](https://wiki.archlinux.org/title/Terminator) is set as the default terminal emulator to take advantage of its ability to split vertically, <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>E</kbd>, and horizontally, <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>O</kbd>.
+- [Terminator](https://wiki.archlinux.org/title/Terminator) is set as the default terminal emulator to take advantage of its ability to split vertically (<kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>E</kbd>) and horizontally (<kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>O</kbd>).
 - Finally, the behavior of highlighting text by holding <kbd>Shift</kbd> while using numpad keys is adjusted to suit most modern users' expectations.
 
 ## Software
