@@ -19,8 +19,6 @@ Shortcut | Effect
 <kbd>Shift</kbd>+<kbd>Super</kbd>+<kbd>T</kbd> | Launch a fun alternative terminal ([`cool-retro-term`](https://github.com/Swordfish90/cool-retro-term)).
 <kbd>Super</kbd>+<kbd>F</kbd> | Launch file manager (`nemo`).
 <kbd>Super</kbd>+<kbd>E</kbd> | Launch text editor (`xed`).
-<kbd>Super</kbd>+<kbd>C</kbd> | Launch calculator (`gnome-calculator`).
-<kbd>Shift</kbd>+<kbd>Super</kbd>+<kbd>C</kbd> | Launch GNOME character map to access emojis and other special characters (`gnome-characters`).
 <kbd>Super</kbd>+<kbd>S</kbd> | Launch settings manager.
 <kbd>Super</kbd>+<kbd>K</kbd> | Kill selected window (Xorg only).
 <kbd>Super</kbd>+<kbd>L</kbd> | Lock screen.
