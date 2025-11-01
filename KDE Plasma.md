@@ -39,15 +39,15 @@
 In addition to the [default GDL software](https://github.com/GoldenDrakeStudios/golden-drake-linux#software), the following packages are installed:
 
 - Several standard KDE apps, including:
+  - [Gwenview](https://apps.kde.org/gwenview/) for viewing images.
+  - [Kamoso](https://apps.kde.org/kamoso/) for taking webcam pictures/video with various filters.
+  - [Discover](https://apps.kde.org/discover/) for finding apps of interest. Installation/updates should still be handled via terminal.
   - [KDE Connect](https://kdeconnect.kde.org/) for seamlessly connecting your PC and smartphone. To ensure the firewall ([UFW](https://wiki.archlinux.org/title/Uncomplicated_Firewall)) won't get in the way, run the following commands in a terminal:
 ```sh
 sudo ufw allow 1714:1764/udp
 sudo ufw allow 1714:1764/tcp
 sudo ufw reload
 ```
-  - [Gwenview](https://apps.kde.org/gwenview/) for viewing images.
-  - [Kamoso](https://apps.kde.org/kamoso/) for taking webcam pictures/video with various filters.
-  - [Discover](https://apps.kde.org/discover/) for finding new apps of interest. Installation and updates should still be handled via terminal (`pacman` or `yay`).
 - A handful of casual [KDE games](https://apps.kde.org/categories/games/):
   - [KBlocks](https://apps.kde.org/kblocks/) (Tetris clone)
   - [KBreakout](https://games.kde.org/games/kbreakout/)

@@ -34,7 +34,7 @@ In addition to the [default GDL software](https://github.com/GoldenDrakeStudios/
   - [Epiphany](https://wiki.gnome.org/Apps/Web) for surfing the web.
   - [Eye of GNOME (eog)](https://wiki.gnome.org/Apps/EyeOfGnome) for viewing images.
   - [GNOME Disk Utility](https://wiki.gnome.org/Apps/Disks) for managing storage devices.
-  - [GNOME Software](https://wiki.gnome.org/Apps/Software) for discovering new apps of interest. Installation and updates should still be handled via terminal (`pacman` or `yay`).
+  - [GNOME Software](https://wiki.gnome.org/Apps/Software) for discovering apps of interest. Installation/updates should still be handled via terminal.
 - A few GNOME extensions, including:
   - [App Indicator](https://extensions.gnome.org/extension/615/appindicator-support/)
   - [Dash to Panel](https://extensions.gnome.org/extension/1160/dash-to-panel/)
