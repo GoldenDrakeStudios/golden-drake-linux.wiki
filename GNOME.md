@@ -7,19 +7,19 @@
 - Red-and-black theme ([Matcha Dark Aliz](https://aur.archlinux.org/packages/matcha-gtk-theme)), neon icons ([BeautyLine](https://aur.archlinux.org/packages/beautyline)), and a golden cursor ([Breeze Amber](https://kver.wordpress.com/2015/01/09/curses-i-mean-cursors/)).
 - Keyboard shortcuts:
 
-| Shortcut | Effect |
-| -------- | ------ |
-| <kbd>Super</kbd>+<kbd>D</kbd> | Show desktop.|
-| <kbd>Super</kbd>+<kbd>W</kbd> | Launch default web browser.|
-| <kbd>Super</kbd>+<kbd>T</kbd> | Launch default terminal (`terminator`).|
-| <kbd>Shift</kbd>+<kbd>Super</kbd>+<kbd>T</kbd> | Launch a fun alternative terminal ([`cool-retro-term`](https://github.com/Swordfish90/cool-retro-term)).|
-| <kbd>Super</kbd>+<kbd>F</kbd> | Launch file manager (`nautilus`).|
-| <kbd>Super</kbd>+<kbd>E</kbd> | Launch text editor (`gedit`).|
-| <kbd>Super</kbd>+<kbd>C</kbd> | Launch calculator (`gnome-calculator`).|
-| <kbd>Shift</kbd>+<kbd>Super</kbd>+<kbd>C</kbd> | Launch GNOME character map to access emojis and other special characters (`gnome-characters`).|
-| <kbd>Super</kbd>+<kbd>S</kbd> | Launch settings manager.|
-| <kbd>Super</kbd>+<kbd>K</kbd> | Kill selected window (Xorg only).|
-| <kbd>Super</kbd>+<kbd>L</kbd> | Lock screen.|
+| Shortcut                                       | Effect                                                                                                   |
+| ---------------------------------------------- | -------------------------------------------------------------------------------------------------------- |
+| <kbd>Super</kbd>+<kbd>D</kbd>                  | Show desktop.                                                                                            |
+| <kbd>Super</kbd>+<kbd>W</kbd>                  | Launch default web browser.                                                                              |
+| <kbd>Super</kbd>+<kbd>T</kbd>                  | Launch default terminal (`terminator`).                                                                  |
+| <kbd>Shift</kbd>+<kbd>Super</kbd>+<kbd>T</kbd> | Launch a fun alternative terminal ([`cool-retro-term`](https://github.com/Swordfish90/cool-retro-term)). |
+| <kbd>Super</kbd>+<kbd>F</kbd>                  | Launch file manager (`nautilus`).                                                                        |
+| <kbd>Super</kbd>+<kbd>E</kbd>                  | Launch text editor (`gedit`).                                                                            |
+| <kbd>Super</kbd>+<kbd>C</kbd>                  | Launch calculator (`gnome-calculator`).                                                                  |
+| <kbd>Shift</kbd>+<kbd>Super</kbd>+<kbd>C</kbd> | Launch GNOME character map to access emojis and other special characters (`gnome-characters`).           |
+| <kbd>Super</kbd>+<kbd>S</kbd>                  | Launch settings manager.                                                                                 |
+| <kbd>Super</kbd>+<kbd>K</kbd>                  | Kill selected window (Xorg only).                                                                        |
+| <kbd>Super</kbd>+<kbd>L</kbd>                  | Lock screen.                                                                                             |
 
 - [Terminator](https://wiki.archlinux.org/title/Terminator) is set as the default terminal emulator to take advantage of its ability to split vertically (<kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>E</kbd>) and horizontally (<kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>O</kbd>). The [GNOME Terminal](https://gitlab.gnome.org/GNOME/gnome-terminal) is still available as a backup and, of course, you can easily install your own favorite terminal.
 - Finally, the behavior of highlighting text by holding <kbd>Shift</kbd> while using numpad keys is adjusted to suit most modern users' expectations.
@@ -34,7 +34,7 @@ In addition to the [default GDL software](https://github.com/GoldenDrakeStudios/
   - [Epiphany](https://wiki.gnome.org/Apps/Web) for surfing the web.
   - [Eye of GNOME (eog)](https://wiki.gnome.org/Apps/EyeOfGnome) for viewing images.
   - [GNOME Disk Utility](https://wiki.gnome.org/Apps/Disks) for managing storage devices.
-  - [GNOME Software](https://wiki.gnome.org/Apps/Software) for discovering new (non-AUR) apps of interest. Installation and updates should still be handled via terminal (`pacman` or `yay`).
+  - [GNOME Software](https://wiki.gnome.org/Apps/Software) for discovering new apps of interest. Installation and updates should still be handled via terminal (`pacman` or `yay`).
 - A few GNOME extensions, including:
   - [App Indicator](https://extensions.gnome.org/extension/615/appindicator-support/)
   - [Dash to Panel](https://extensions.gnome.org/extension/1160/dash-to-panel/)
@@ -51,5 +51,4 @@ In addition to the [default GDL software](https://github.com/GoldenDrakeStudios/
 
 ## Notes
 
-- To update your system, type `yayup` in a terminal.
 - Some options unavailable in GNOME Settings may be found in GNOME Tweaks or GNOME Extensions.

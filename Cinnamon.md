@@ -7,21 +7,21 @@
 - Red-and-black theme ([Matcha Dark Aliz](https://aur.archlinux.org/packages/matcha-gtk-theme)), neon icons ([BeautyLine](https://aur.archlinux.org/packages/beautyline)), and a golden cursor ([Breeze Amber](https://kver.wordpress.com/2015/01/09/curses-i-mean-cursors/)).
 - Keyboard shortcuts:
 
-| Shortcut | Effect |
-| -------- | ------ |
-| <kbd>Super</kbd>+<kbd>↑</kbd> | Maximize/unmaximize window. |
-| <kbd>Super</kbd>+<kbd>↓</kbd> | Minimize window. |
-| <kbd>Super</kbd>+<kbd>←</kbd>/<kbd>→</kbd> | Tile window to the left/right (<kbd>Super</kbd> can also be used with numpad keys for tiling to the corners, top/bottom, and center of the screen). |
-| <kbd>Shift</kbd>+<kbd>🔆⇧</kbd>/<kbd>🔅⇩</kbd> | Increase/decrease window opacity (alternatively, scroll the mouse wheel on the window's title bar). |
-| <kbd>Super</kbd>+<kbd>D</kbd> | Show desktop. |
-| <kbd>Super</kbd>+<kbd>W</kbd> | Launch default web browser. |
-| <kbd>Super</kbd>+<kbd>T</kbd> | Launch default terminal (`terminator`). |
-| <kbd>Shift</kbd>+<kbd>Super</kbd>+<kbd>T</kbd> | Launch a fun alternative terminal ([`cool-retro-term`](https://github.com/Swordfish90/cool-retro-term)). |
-| <kbd>Super</kbd>+<kbd>F</kbd> | Launch file manager (`nemo`). |
-| <kbd>Super</kbd>+<kbd>E</kbd> | Launch text editor (`xed`). |
-| <kbd>Super</kbd>+<kbd>S</kbd> | Launch settings manager. |
-| <kbd>Super</kbd>+<kbd>K</kbd> | Kill selected window (Xorg only). |
-| <kbd>Super</kbd>+<kbd>L</kbd> | Lock screen. |
+| Shortcut                                       | Effect                                                                                                                                              |
+| ---------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------- |
+| <kbd>Super</kbd>+<kbd>↑</kbd>                  | Maximize/unmaximize window.                                                                                                                         |
+| <kbd>Super</kbd>+<kbd>↓</kbd>                  | Minimize window.                                                                                                                                    |
+| <kbd>Super</kbd>+<kbd>←</kbd>/<kbd>→</kbd>     | Tile window to the left/right (<kbd>Super</kbd> can also be used with numpad keys for tiling to the corners, top/bottom, and center of the screen). |
+| <kbd>Shift</kbd>+<kbd>🔆⇧</kbd>/<kbd>🔅⇩</kbd> | Increase/decrease window opacity (alternatively, scroll the mouse wheel on the window's title bar).                                                 |
+| <kbd>Super</kbd>+<kbd>D</kbd>                  | Show desktop.                                                                                                                                       |
+| <kbd>Super</kbd>+<kbd>W</kbd>                  | Launch default web browser.                                                                                                                         |
+| <kbd>Super</kbd>+<kbd>T</kbd>                  | Launch default terminal (`terminator`).                                                                                                             |
+| <kbd>Shift</kbd>+<kbd>Super</kbd>+<kbd>T</kbd> | Launch a fun alternative terminal ([`cool-retro-term`](https://github.com/Swordfish90/cool-retro-term)).                                            |
+| <kbd>Super</kbd>+<kbd>F</kbd>                  | Launch file manager (`nemo`).                                                                                                                       |
+| <kbd>Super</kbd>+<kbd>E</kbd>                  | Launch text editor (`xed`).                                                                                                                         |
+| <kbd>Super</kbd>+<kbd>S</kbd>                  | Launch settings manager.                                                                                                                            |
+| <kbd>Super</kbd>+<kbd>K</kbd>                  | Kill selected window (Xorg only).                                                                                                                   |
+| <kbd>Super</kbd>+<kbd>L</kbd>                  | Lock screen.                                                                                                                                        |
 
 - [Terminator](https://wiki.archlinux.org/title/Terminator) is set as the default terminal emulator to take advantage of its ability to split vertically (<kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>E</kbd>) and horizontally (<kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>O</kbd>).
 - Finally, the behavior of highlighting text by holding <kbd>Shift</kbd> while using numpad keys is adjusted to suit most modern users' expectations.
@@ -39,7 +39,3 @@ In addition to all the [default GDL software](https://github.com/GoldenDrakeStud
   - [Sudoku](https://wiki.gnome.org/Apps/Sudoku)
   - [Iagno](https://wiki.gnome.org/action/show/Apps/Reversi) (Reversi/Othello)
   - [Quadrapassel](https://wiki.gnome.org/Apps/Quadrapassel) (Tetris clone)
-
-## Notes
-
-- To update your system, type `yayup` in a terminal.
