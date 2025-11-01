@@ -2,7 +2,7 @@ Welcome to the [Golden Drake Linux (GDL)](https://goldendrakestudios.com/golden-
 
 Custom keyboard shortcuts and other details specific to each of GDL's [desktop environments](https://wiki.archlinux.org/title/Desktop_environment) are available here:
 
-- [[KDE-Plasma|KDE Plasma]]
+- [[KDE Plasma]]
 - [[GNOME]]
 - [[Cinnamon]]
 - [[Xfce]]

@@ -1,9 +1,3 @@
----
-aliases:
-  - KDE Plasma
-  - KDE
-  - Plasma
----
 [KDE Plasma](https://kde.org/plasma-desktop/) is a popular and feature-rich desktop environment. It's more familiar, customizable, and light on resources than GNOME, more versatile than Cinnamon, and more modern than Xfce. Highly recommended for most users!
 
 [![Screenshot of GDL's KDE Plasma environment](images/gdl-kde-plasma-small.jpg)](images/gdl-kde-plasma.jpg "KDE Plasma. Click to enlarge!")
